@@ -103,6 +103,14 @@ h1 .thin{color:var(--stamp)}
 .ys .tdesc{color:#4A5C6E}
 .ys .cta{color:#FBF6EC;background:#C4551F}
 .ys .tri{border-left:9px solid #FBF6EC}
+.ll{background:linear-gradient(180deg,#B9A6DC 0%,#DCCBEB 55%,#F1DDE4 100%)}
+.ll .eyebrow{color:#4B3577}.ll .eyebrow .sp{color:#B8671C;font-weight:800}
+.ll h2{font-family:var(--serif);font-style:italic;font-weight:500;font-size:28px;color:#2A2140}
+.ll h2 b{color:#6B4FA0;font-weight:600}
+.ll .xo{font-family:var(--serif);font-style:italic;color:#B8671C;font-size:13px;margin-top:6px}
+.ll .tdesc{color:#4B3577}
+.ll .cta{color:#FFF8E8;background:#6B4FA0}
+.ll .tri{border-left:9px solid #FFF8E8}
 
 .it{background:#0A0E1A;color:#ECF1F8}
 .it::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
@@ -432,7 +440,7 @@ footer{margin:40px 22px 0 46px;padding-top:14px;border-top:1.5px solid var(--ink
     </div>
 
     <div class="reel">
-      <div class="reelno"><span class="rn">REEL 10</span><span class="rl"></span><span class="rc">28 SCENES · <b>NEW</b></span></div>
+      <div class="reelno"><span class="rn">REEL 10</span><span class="rl"></span><span class="rc">28 SCENES</span></div>
       <div class="frame"><div class="sprocket"></div>
         <a class="tcard ys" href="./youngsheldon/" onclick="mark('youngsheldon')">
           <span class="still"><img src="./posters/youngsheldon.jpg" alt="" loading="lazy"></span>
@@ -444,7 +452,20 @@ footer{margin:40px 22px 0 46px;padding-top:14px;border-top:1.5px solid var(--ink
       <div class="sprocket"></div></div>
     </div>
 
-    <div class="soon">NEXT REELS — THE OFFICE · DEVIL WEARS PRADA 2</div>
+        <div class="reel">
+      <div class="reelno"><span class="rn">REEL 11</span><span class="rl"></span><span class="rc">25 SCENES · <b>NEW</b></span></div>
+      <div class="frame"><div class="sprocket"></div>
+        <a class="tcard ll" href="./lalaland/" onclick="mark('lalaland')">
+          <span class="still"><img src="./posters/lalaland.jpg" alt="" loading="lazy"></span>
+          <div class="eyebrow"><span class="sp">&#9670; LOS ANGELES &middot; 2016</span></div>
+          <h2>la la <b>land</b></h2>
+          <div class="xo">not on my watch</div>
+          <div class="tfoot"><div class="tdesc">꿈과 일, 사랑 사이에서 배우는 협상·전화·일상 영어</div><span class="cta"><span class="tri"></span>입장 &rarr;</span></div>
+        </a>
+      <div class="sprocket"></div></div>
+    </div>
+
+<div class="soon">NEXT REELS — THE OFFICE · DEVIL WEARS PRADA 2</div>
   </div>
 
   <div id="lib" class="hidden">
@@ -470,6 +491,7 @@ const TITLES={
  intern:{name:"THE INTERN",color:"#7A4E2D"},
  prada:{name:"PRADA",color:"#C1121F"},
  youngsheldon:{name:"YOUNG SHELDON",color:"#C4551F"},
+ lalaland:{name:"LA LA LAND",color:"#6B4FA0"},
 };
 const CATS=["전체","일상대화","감정·리액션","연애·관계","유머·티키타카","회의·업무","전화·컨콜","면접·격식"];
 function mark(t){ try{localStorage.setItem('ls_last',JSON.stringify({t,label:TITLES[t].name,id:'',expr:''}));}catch(e){} }

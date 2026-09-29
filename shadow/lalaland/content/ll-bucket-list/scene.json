@@ -1,0 +1,228 @@
+{
+ "id": "ll-bucket-list",
+ "title": "You can knock that off your bucket list",
+ "sub": "LA LA LAND · 2016",
+ "category": "연애·관계",
+ "difficulty": 3,
+ "expression": "You can knock that off your bucket list",
+ "meaning": "버킷리스트에서 하나 지울 수 있잖아",
+ "video": "bucket_list.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 1.95,
+   "who": "SEB",
+   "en": "It's so nice to be home.",
+   "ko": "집에 오니까 정말 좋다.",
+   "star": false
+  },
+  {
+   "start": 4.63,
+   "end": 6.45,
+   "who": "MIA",
+   "en": "I'm so glad you're home.",
+   "ko": "당신 와서 너무 좋아.",
+   "star": false
+  },
+  {
+   "start": 9.21,
+   "end": 10.35,
+   "who": "SEB",
+   "en": "How's the play goin'?",
+   "ko": "연극은 잘 돼가?",
+   "star": false
+  },
+  {
+   "start": 10.99,
+   "end": 12.87,
+   "who": "MIA",
+   "en": "Um... I'm nervous.",
+   "ko": "음... 떨려.",
+   "star": false
+  },
+  {
+   "start": 13.25,
+   "end": 14.69,
+   "who": "SEB",
+   "en": "You are? Why?",
+   "ko": "그래? 왜?",
+   "star": false
+  },
+  {
+   "start": 15.11,
+   "end": 17.45,
+   "who": "MIA",
+   "en": "Because what if people show up?",
+   "ko": "사람들이 오면 어떡해?",
+   "star": false
+  },
+  {
+   "start": 19.31,
+   "end": 20.53,
+   "who": "SEB",
+   "en": "You nervous about what they think?",
+   "ko": "사람들이 어떻게 생각할지 걱정돼?",
+   "star": false
+  },
+  {
+   "start": 21.57,
+   "end": 26.07,
+   "who": "MIA",
+   "en": "I'm nervous to do it. I'm nervous to get up on a stage and perform for people...",
+   "ko": "하는 게 떨려. 무대에 올라가서 사람들 앞에서 공연하는 게.",
+   "star": false
+  },
+  {
+   "start": 26.11,
+   "end": 27.59,
+   "who": "MIA",
+   "en": "I mean, I don't need to say that to you.",
+   "ko": "당신한테 이런 말 할 필요는 없겠지만.",
+   "star": false
+  },
+  {
+   "start": 27.71,
+   "end": 28.33,
+   "who": "SEB",
+   "en": "It's gonna be incredible.",
+   "ko": "대단할 거야.",
+   "star": false
+  },
+  {
+   "start": 28.37,
+   "end": 30.69,
+   "who": "MIA",
+   "en": "You don't get it, but I'm terrified.",
+   "ko": "당신은 모르겠지만, 나 무서워.",
+   "star": false
+  },
+  {
+   "start": 31.07,
+   "end": 34.53,
+   "who": "SEB",
+   "en": "They should be so lucky to see it. I can't wait.",
+   "ko": "그걸 보는 사람들이 운 좋은 거지. 빨리 보고 싶다.",
+   "star": false
+  },
+  {
+   "start": 35.03,
+   "end": 36.11,
+   "who": "MIA",
+   "en": "I can.",
+   "ko": "난 안 기다려져.",
+   "star": false
+  },
+  {
+   "start": 38.67,
+   "end": 39.93,
+   "who": "MIA",
+   "en": "When do you leave, the morning?",
+   "ko": "언제 가? 아침에?",
+   "star": false
+  },
+  {
+   "start": 40.55,
+   "end": 44.53,
+   "who": "SEB",
+   "en": "Yeah. 6:45. Boise.",
+   "ko": "응. 6시 45분. 보이시.",
+   "star": false
+  },
+  {
+   "start": 52.01,
+   "end": 53.15,
+   "who": "SEB",
+   "en": "You should come.",
+   "ko": "같이 가자.",
+   "star": false
+  },
+  {
+   "start": 54.77,
+   "end": 55.95,
+   "who": "MIA",
+   "en": "To Boise?",
+   "ko": "보이시에?",
+   "star": false
+  },
+  {
+   "start": 56.35,
+   "end": 58.15,
+   "who": "SEB",
+   "en": "Yeah, you can knock that off your bucket list.",
+   "ko": "응, 버킷리스트에서 하나 지울 수 있잖아.",
+   "star": true
+  },
+  {
+   "start": 58.23,
+   "end": 61.89,
+   "who": "MIA",
+   "en": "Oh, that would be... really exciting. I wish I could.",
+   "ko": "아, 그거... 정말 신나겠다. 갈 수 있으면 좋을 텐데.",
+   "star": true
+  },
+  {
+   "start": 62.35,
+   "end": 63.39,
+   "who": "MIA",
+   "en": "What are you doing after the tour?",
+   "ko": "투어 끝나면 뭐 해?",
+   "star": false
+  },
+  {
+   "start": 64.85,
+   "end": 65.83,
+   "who": "SEB",
+   "en": "Why can't you?",
+   "ko": "왜 못 가?",
+   "star": false
+  },
+  {
+   "start": 66.23,
+   "end": 67.11,
+   "who": "MIA",
+   "en": "Come to Boise?",
+   "ko": "보이시 가는 거?",
+   "star": false
+  },
+  {
+   "start": 67.71,
+   "end": 68.29,
+   "who": "MIA",
+   "en": "'Cause I have to rehearse.",
+   "ko": "연습해야 하니까.",
+   "star": false
+  },
+  {
+   "start": 69.51,
+   "end": 75.95,
+   "who": "SEB",
+   "en": "But can't you rehearse anywhere? Anywhere you are?",
+   "ko": "근데 연습은 어디서든 할 수 있잖아? 네가 있는 곳 어디서든.",
+   "star": true
+  },
+  {
+   "start": 77.09,
+   "end": 78.75,
+   "who": "MIA",
+   "en": "I mean, I guess.",
+   "ko": "뭐, 그렇긴 하지.",
+   "star": false
+  },
+  {
+   "start": 80.19,
+   "end": 89.67,
+   "who": "MIA",
+   "en": "Um... all my stuff is here, and it's in two weeks, so I don't really think that would be... the best idea right now, but...",
+   "ko": "음... 내 짐도 다 여기 있고 공연도 2주 뒤라서, 지금은 좋은 생각 같지 않아.",
+   "star": false
+  },
+  {
+   "start": 89.71,
+   "end": 91.87,
+   "who": "MIA",
+   "en": "I wish I could.",
+   "ko": "갈 수 있으면 좋을 텐데.",
+   "star": false
+  }
+ ]
+}

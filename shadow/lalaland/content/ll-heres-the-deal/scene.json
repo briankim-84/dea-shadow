@@ -1,0 +1,76 @@
+{
+ "id": "ll-heres-the-deal",
+ "title": "Here's the deal",
+ "sub": "LA LA LAND · 2016",
+ "category": "회의·업무",
+ "difficulty": 2,
+ "expression": "Here's the deal",
+ "meaning": "자, 얘기하자면 이래",
+ "video": "heres_the_deal.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 3.41,
+   "who": "KEITH",
+   "en": "Sebastian. Come on in, man.",
+   "ko": "세바스찬. 들어와.",
+   "star": false
+  },
+  {
+   "start": 5.13,
+   "end": 6.11,
+   "who": "KEITH",
+   "en": "Thanks for comin'.",
+   "ko": "와줘서 고마워.",
+   "star": false
+  },
+  {
+   "start": 6.15,
+   "end": 7.15,
+   "who": "SEB",
+   "en": "Thanks for having me.",
+   "ko": "불러줘서 고마워.",
+   "star": true
+  },
+  {
+   "start": 7.19,
+   "end": 8.39,
+   "who": "KEITH",
+   "en": "Wasn't sure I'd see you today.",
+   "ko": "오늘 올지 몰랐어.",
+   "star": false
+  },
+  {
+   "start": 9.97,
+   "end": 11.17,
+   "who": "KEITH",
+   "en": "So... Here's the deal.",
+   "ko": "자... 얘기하자면 이래.",
+   "star": true
+  },
+  {
+   "start": 11.63,
+   "end": 14.69,
+   "who": "KEITH",
+   "en": "We got distribution with Universal. We've got our own imprint.",
+   "ko": "유니버설이랑 유통 계약했어. 우리 레이블도 있고.",
+   "star": false
+  },
+  {
+   "start": 14.73,
+   "end": 15.61,
+   "who": "KEITH",
+   "en": "About to go on the road.",
+   "ko": "곧 투어 나가.",
+   "star": false
+  },
+  {
+   "start": 16.37,
+   "end": 22.01,
+   "who": "KEITH",
+   "en": "Uh, we can pay you 1,000 bucks a week, plus a cut of the ticket revenue and merchandising. Sound good?",
+   "ko": "음, 주에 천 달러 줄 수 있어. 거기에 티켓 수익이랑 굿즈 수익 일부도 주고. 어때?",
+   "star": true
+  }
+ ]
+}

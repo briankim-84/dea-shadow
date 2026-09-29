@@ -1,0 +1,36 @@
+{
+ "id": "ll-havent-heard-from-you",
+ "title": "I haven't heard from you in a little while",
+ "sub": "LA LA LAND · 2016",
+ "category": "전화·컨콜",
+ "difficulty": 1,
+ "expression": "I haven't heard from you in a little while",
+ "meaning": "한동안 연락이 없어서",
+ "video": "havent_heard_from_you.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 4.83,
+   "who": "MIA",
+   "en": "Hey, it's me. Uh, I'm not sure where you are right now.",
+   "ko": "나야. 음, 지금 어디 있는지 잘 모르겠네.",
+   "star": true
+  },
+  {
+   "start": 4.87,
+   "end": 5.63,
+   "who": "MIA",
+   "en": "I think Boston? Maybe Dallas, I don't know.",
+   "ko": "보스턴인가? 댈러스일 수도 있고. 모르겠다.",
+   "star": false
+  },
+  {
+   "start": 7.05,
+   "end": 13.35,
+   "who": "MIA",
+   "en": "I haven't heard from you in a little while and I miss you.",
+   "ko": "한동안 연락이 없어서. 보고 싶어.",
+   "star": true
+  }
+ ]
+}

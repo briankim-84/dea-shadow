@@ -1,0 +1,236 @@
+{
+ "id": "ll-break-coming-up",
+ "title": "You don't have a break coming up, do you?",
+ "sub": "LA LA LAND · 2016",
+ "category": "일상대화",
+ "difficulty": 2,
+ "expression": "You don't have a break coming up, do you?",
+ "meaning": "곧 쉬는 시간이거나 하진 않죠?",
+ "video": "break_coming_up.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 5.35,
+   "who": "MIA",
+   "en": "You again! What are you doing here?",
+   "ko": "또 당신이네요! 여긴 웬일이에요?",
+   "star": false
+  },
+  {
+   "start": 5.49,
+   "end": 8.89,
+   "who": "SEB",
+   "en": "Oh, you know, just meetings and... studio heads and...",
+   "ko": "아, 뭐, 미팅도 있고... 스튜디오 높은 분들도 만나고...",
+   "star": false
+  },
+  {
+   "start": 8.93,
+   "end": 9.85,
+   "who": "MIA",
+   "en": "How'd you get on the lot?",
+   "ko": "촬영소엔 어떻게 들어왔어요?",
+   "star": false
+  },
+  {
+   "start": 10.55,
+   "end": 13.11,
+   "who": "SEB",
+   "en": "I basically just hauled ass past the guard gates.",
+   "ko": "그냥 경비 초소 앞을 냅다 뛰어 지나왔어요.",
+   "star": false
+  },
+  {
+   "start": 13.75,
+   "end": 15.65,
+   "who": "SEB",
+   "en": "I think I have 20 minutes until they find me.",
+   "ko": "들키기까지 20분쯤 남은 것 같아요.",
+   "star": false
+  },
+  {
+   "start": 16.71,
+   "end": 18.23,
+   "who": "SEB",
+   "en": "You don't have a break coming up, do you?",
+   "ko": "혹시 곧 쉬는 시간이거나 하진 않죠?",
+   "star": true
+  },
+  {
+   "start": 18.27,
+   "end": 19.25,
+   "who": "MIA",
+   "en": "I'm off in 10 minutes, so...",
+   "ko": "10분 뒤에 끝나요.",
+   "star": true
+  },
+  {
+   "start": 21.41,
+   "end": 22.71,
+   "who": "SEB",
+   "en": "Can I hide in the bathroom?",
+   "ko": "화장실에 숨어 있어도 돼요?",
+   "star": false
+  },
+  {
+   "start": 28.67,
+   "end": 30.59,
+   "who": "MIA",
+   "en": "Um... I actually do have to check. I'm sorry.",
+   "ko": "음... 사실 물어보긴 해야 해요. 미안해요.",
+   "star": false
+  },
+  {
+   "start": 34.97,
+   "end": 38.19,
+   "who": "MIA",
+   "en": "That's the window that Humphrey Bogart and Ingrid Bergman looked out of in Casablanca.",
+   "ko": "저게 카사블랑카에서 험프리 보가트랑 잉그리드 버그만이 내다보던 창문이에요.",
+   "star": false
+  },
+  {
+   "start": 39.83,
+   "end": 43.15,
+   "who": "SEB",
+   "en": "I can't believe you work right across the street from that.",
+   "ko": "그 바로 건너편에서 일한다니 믿기지가 않네요.",
+   "star": false
+  },
+  {
+   "start": 44.01,
+   "end": 46.63,
+   "who": "SEB",
+   "en": "What was your Bogart's name?",
+   "ko": "당신의 보가트 이름이 뭐였죠?",
+   "star": false
+  },
+  {
+   "start": 47.61,
+   "end": 49.47,
+   "who": "SEB",
+   "en": "What's his name? Is it Greg?",
+   "ko": "이름이 뭐더라? 그렉이던가?",
+   "star": false
+  },
+  {
+   "start": 49.95,
+   "end": 51.47,
+   "who": "MIA",
+   "en": "Yeah. Greg.",
+   "ko": "네. 그렉.",
+   "star": false
+  },
+  {
+   "start": 52.11,
+   "end": 54.93,
+   "who": "SEB",
+   "en": "Right. How long have you been...",
+   "ko": "맞다. 얼마나 오래...",
+   "star": false
+  },
+  {
+   "start": 54.97,
+   "end": 56.85,
+   "who": "MIA",
+   "en": "We've been seeing each other for about a month.",
+   "ko": "한 달쯤 만났어요.",
+   "star": true
+  },
+  {
+   "start": 58.55,
+   "end": 59.57,
+   "who": "MIA",
+   "en": "He's, um... He's sweet.",
+   "ko": "그 사람... 다정해요.",
+   "star": false
+  },
+  {
+   "start": 59.61,
+   "end": 62.05,
+   "who": "MIA",
+   "en": "Anyway, I love being around this stuff, you know?",
+   "ko": "아무튼 난 이런 것들 곁에 있는 게 좋아요.",
+   "star": false
+  },
+  {
+   "start": 62.09,
+   "end": 62.93,
+   "who": "SEB",
+   "en": "I know what you mean.",
+   "ko": "무슨 말인지 알아요.",
+   "star": true
+  },
+  {
+   "start": 62.97,
+   "end": 66.49,
+   "who": "SEB",
+   "en": "I get coffee five miles out of the way just so I can be near a jazz club.",
+   "ko": "저도 재즈 클럽 근처에 있고 싶어서 일부러 5마일이나 돌아가서 커피 사요.",
+   "star": true
+  },
+  {
+   "start": 67.33,
+   "end": 68.71,
+   "who": "SEB",
+   "en": "Yeah, the Van Beek. Do you know it?",
+   "ko": "네, 밴 빅이라고. 알아요?",
+   "star": false
+  },
+  {
+   "start": 69.23,
+   "end": 72.25,
+   "who": "SEB",
+   "en": "All the big swing bands used to play there. Count Basie, Chick Webb.",
+   "ko": "유명한 스윙 밴드들이 다 거기서 연주했어요. 카운트 베이시, 칙 웹.",
+   "star": false
+  },
+  {
+   "start": 73.79,
+   "end": 75.89,
+   "who": "SEB",
+   "en": "Anyway, it's a samba-tapas place now, so...",
+   "ko": "아무튼 지금은 삼바·타파스 집이 됐지만요.",
+   "star": false
+  },
+  {
+   "start": 77.65,
+   "end": 79.03,
+   "who": "MIA",
+   "en": "What's a samba-tapas place?",
+   "ko": "삼바·타파스 집이 뭐예요?",
+   "star": false
+  },
+  {
+   "start": 79.27,
+   "end": 80.85,
+   "who": "SEB",
+   "en": "It's just a samba place where they serve tapas.",
+   "ko": "삼바 추는 데서 타파스 파는 거요.",
+   "star": false
+  },
+  {
+   "start": 81.93,
+   "end": 84.29,
+   "who": "SEB",
+   "en": "Yeah, so the joke's on... history?",
+   "ko": "그러니까 웃음거리가 된 건... 역사죠?",
+   "star": false
+  },
+  {
+   "start": 85.09,
+   "end": 86.25,
+   "who": "SEB",
+   "en": "I don't know. That's L.A.",
+   "ko": "모르겠어요. 그게 LA예요.",
+   "star": false
+  },
+  {
+   "start": 86.31,
+   "end": 89.59,
+   "who": "SEB",
+   "en": "They just worship everything and they value nothing.",
+   "ko": "뭐든 떠받들면서 정작 아무것도 소중히 여기지 않죠.",
+   "star": true
+  }
+ ]
+}

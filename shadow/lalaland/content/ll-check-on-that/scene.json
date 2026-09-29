@@ -1,0 +1,84 @@
+{
+ "id": "ll-check-on-that",
+ "title": "Let me check on that for you",
+ "sub": "LA LA LAND · 2016",
+ "category": "회의·업무",
+ "difficulty": 1,
+ "expression": "Let me check on that for you",
+ "meaning": "확인해 드릴게요",
+ "video": "check_on_that.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 3.45,
+   "who": "CUSTOMER",
+   "en": "Excuse me. This is gluten-free, right?",
+   "ko": "저기요. 이거 글루텐프리 맞죠?",
+   "star": true
+  },
+  {
+   "start": 4.49,
+   "end": 5.26,
+   "who": "MIA",
+   "en": "No.",
+   "ko": "아니요.",
+   "star": false
+  },
+  {
+   "start": 8.41,
+   "end": 9.35,
+   "who": "CUSTOMER",
+   "en": "Ugh! I'd like a refund.",
+   "ko": "아으! 환불해 주세요.",
+   "star": true
+  },
+  {
+   "start": 10.85,
+   "end": 13.77,
+   "who": "MIA",
+   "en": "Okay. Let me check on that for you.",
+   "ko": "네. 확인해 드릴게요.",
+   "star": true
+  },
+  {
+   "start": 16.93,
+   "end": 18.37,
+   "who": "MANAGER",
+   "en": "Mia... You're closing Friday.",
+   "ko": "미아... 금요일 마감 네가 해.",
+   "star": false
+  },
+  {
+   "start": 19.47,
+   "end": 21.79,
+   "who": "MIA",
+   "en": "I can't close on Friday. I have an audition, remember?",
+   "ko": "금요일 마감은 못 해요. 오디션 있다고 했잖아요.",
+   "star": true
+  },
+  {
+   "start": 22.09,
+   "end": 24.11,
+   "who": "MANAGER",
+   "en": "Do I look like I care? Reschedule it.",
+   "ko": "내가 신경 쓸 것 같니? 일정 바꿔.",
+   "star": true
+  },
+  {
+   "start": 24.55,
+   "end": 27.55,
+   "who": "MANAGER",
+   "en": "Oh, and we need to have a little talk tomorrow, okay?",
+   "ko": "아, 그리고 내일 얘기 좀 하자.",
+   "star": true
+  },
+  {
+   "start": 27.75,
+   "end": 28.95,
+   "who": "MANAGER",
+   "en": "Fix your apron, please.",
+   "ko": "앞치마 좀 똑바로 해.",
+   "star": false
+  }
+ ]
+}

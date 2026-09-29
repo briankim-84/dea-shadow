@@ -1,0 +1,76 @@
+{
+ "id": "ll-trying-to-reach",
+ "title": "I'm trying to reach ~",
+ "sub": "LA LA LAND · 2016",
+ "category": "전화·컨콜",
+ "difficulty": 2,
+ "expression": "I'm trying to reach ~",
+ "meaning": "~와 통화하려고 하는데요",
+ "video": "trying_to_reach.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 2.72,
+   "who": "JANE",
+   "en": "Hi, I'm trying to reach Mia Dolan.",
+   "ko": "안녕하세요, 미아 돌란 씨와 통화하려고 하는데요.",
+   "star": true
+  },
+  {
+   "start": 4.71,
+   "end": 5.23,
+   "who": "SEB",
+   "en": "Wrong number.",
+   "ko": "잘못 거셨어요.",
+   "star": false
+  },
+  {
+   "start": 6.05,
+   "end": 8.07,
+   "who": "JANE",
+   "en": "She's not answering her cell. I was told I might find her here.",
+   "ko": "휴대폰을 안 받으셔서요. 이 번호로 연락될 수도 있다고 들었어요.",
+   "star": true
+  },
+  {
+   "start": 8.1,
+   "end": 8.89,
+   "who": "SEB",
+   "en": "Not anymore.",
+   "ko": "이제는 아니에요.",
+   "star": false
+  },
+  {
+   "start": 9.67,
+   "end": 11.25,
+   "who": "JANE",
+   "en": "Okay, well, if you do talk to her...",
+   "ko": "그럼, 혹시 통화하시게 되면...",
+   "star": false
+  },
+  {
+   "start": 11.29,
+   "end": 11.74,
+   "who": "SEB",
+   "en": "I won't.",
+   "ko": "안 할 거예요.",
+   "star": false
+  },
+  {
+   "start": 11.77,
+   "end": 13.99,
+   "who": "JANE",
+   "en": "...could you tell her Jane at Amy Brandt Casting is trying to reach her?",
+   "ko": "...에이미 브란트 캐스팅의 제인이 연락하려 한다고 전해주시겠어요?",
+   "star": true
+  },
+  {
+   "start": 20.95,
+   "end": 21.49,
+   "who": "SEB",
+   "en": "Casting?",
+   "ko": "캐스팅이요?",
+   "star": false
+  }
+ ]
+}

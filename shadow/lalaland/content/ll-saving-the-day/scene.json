@@ -1,0 +1,228 @@
+{
+ "id": "ll-saving-the-day",
+ "title": "Thank you for saving the day",
+ "sub": "LA LA LAND · 2016",
+ "category": "유머·티키타카",
+ "difficulty": 2,
+ "expression": "Thank you for saving the day",
+ "meaning": "덕분에 살았어요",
+ "video": "saving_the_day.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 2.73,
+   "who": "MIA",
+   "en": "I know that guy. Did you get your keys?",
+   "ko": "아는 사람이라서요. 키는 받았어요?",
+   "star": false
+  },
+  {
+   "start": 7.05,
+   "end": 8.21,
+   "who": "MIA",
+   "en": "Can you grab mine?",
+   "ko": "제 것도 좀 갖다줄래요?",
+   "star": false
+  },
+  {
+   "start": 8.79,
+   "end": 9.43,
+   "who": "SEB",
+   "en": "Can I what?",
+   "ko": "뭘 해달라고요?",
+   "star": false
+  },
+  {
+   "start": 9.57,
+   "end": 11.31,
+   "who": "MIA",
+   "en": "Would you be able to grab mine? My keys?",
+   "ko": "제 것도 좀 갖다줄 수 있어요? 제 키요.",
+   "star": true
+  },
+  {
+   "start": 11.35,
+   "end": 12.01,
+   "who": "SEB",
+   "en": "I can't hear.",
+   "ko": "안 들려요.",
+   "star": false
+  },
+  {
+   "start": 12.35,
+   "end": 13.53,
+   "who": "MIA",
+   "en": "Can you grab my keys?",
+   "ko": "제 키 좀 갖다줄래요?",
+   "star": false
+  },
+  {
+   "start": 20.73,
+   "end": 21.57,
+   "who": "SEB",
+   "en": "What kind?",
+   "ko": "무슨 차예요?",
+   "star": false
+  },
+  {
+   "start": 21.75,
+   "end": 24.77,
+   "who": "MIA",
+   "en": "It's a Prius.",
+   "ko": "프리우스요.",
+   "star": false
+  },
+  {
+   "start": 24.81,
+   "end": 26.91,
+   "who": "SEB",
+   "en": "That doesn't help me.",
+   "ko": "그걸로는 못 찾아요.",
+   "star": false
+  },
+  {
+   "start": 27.11,
+   "end": 27.85,
+   "who": "MIA",
+   "en": "With a green ribbon.",
+   "ko": "초록 리본 달린 거요.",
+   "star": false
+  },
+  {
+   "start": 32.59,
+   "end": 34.79,
+   "who": "SEB",
+   "en": "Those look, uh, comfortable.",
+   "ko": "그거, 어, 편해 보이네요.",
+   "star": false
+  },
+  {
+   "start": 37.85,
+   "end": 39.95,
+   "who": "MIA",
+   "en": "Thank you for saving the day back there.",
+   "ko": "아까 구해줘서 고마워요.",
+   "star": true
+  },
+  {
+   "start": 42.45,
+   "end": 44.75,
+   "who": "SEB",
+   "en": "Well, you didn't really give me much of a choice.",
+   "ko": "뭐, 딱히 선택권을 준 것도 아니잖아요.",
+   "star": true
+  },
+  {
+   "start": 46.05,
+   "end": 48.51,
+   "who": "MIA",
+   "en": "It's pretty strange that we keep running into each other.",
+   "ko": "우리 자꾸 마주치는 거 좀 이상하네요.",
+   "star": true
+  },
+  {
+   "start": 49.39,
+   "end": 53.51,
+   "who": "SEB",
+   "en": "It is strange. Maybe it means something.",
+   "ko": "이상하긴 하네요. 무슨 의미가 있는 건지도 몰라요.",
+   "star": true
+  },
+  {
+   "start": 53.55,
+   "end": 54.21,
+   "who": "MIA",
+   "en": "I doubt it.",
+   "ko": "그럴 리가요.",
+   "star": false
+  },
+  {
+   "start": 54.25,
+   "end": 54.77,
+   "who": "SEB",
+   "en": "Yeah, I don't think so.",
+   "ko": "네, 저도 아닐 것 같아요.",
+   "star": false
+  },
+  {
+   "start": 54.81,
+   "end": 55.61,
+   "who": "MIA",
+   "en": "Where's my car?",
+   "ko": "내 차 어디 있지?",
+   "star": false
+  },
+  {
+   "start": 57.05,
+   "end": 58.57,
+   "who": "SEB",
+   "en": "You gotta put that thing to your chin.",
+   "ko": "그걸 턱에 대야 돼요.",
+   "star": false
+  },
+  {
+   "start": 61.55,
+   "end": 63.17,
+   "who": "SEB",
+   "en": "Yeah, it makes your head into an antenna, so...",
+   "ko": "그러면 머리가 안테나가 되거든요.",
+   "star": false
+  },
+  {
+   "start": 63.21,
+   "end": 65.89,
+   "who": "SEB",
+   "en": "I think it gives you cancer, but you find your car faster.",
+   "ko": "암에 걸린다던데, 차는 빨리 찾아요.",
+   "star": false
+  },
+  {
+   "start": 66.85,
+   "end": 69.73,
+   "who": "SEB",
+   "en": "You don't live as long, but you get where you're going quicker, so it all evens out.",
+   "ko": "오래는 못 살아도 목적지엔 빨리 가니까 결국 쌤쌤이에요.",
+   "star": false
+  },
+  {
+   "start": 69.77,
+   "end": 70.57,
+   "who": "MIA",
+   "en": "That sounds terrible.",
+   "ko": "끔찍하네요.",
+   "star": false
+  },
+  {
+   "start": 71.25,
+   "end": 72.13,
+   "who": "SEB",
+   "en": "Just a suggestion.",
+   "ko": "그냥 제안이에요.",
+   "star": false
+  },
+  {
+   "start": 72.97,
+   "end": 76.73,
+   "who": "MIA",
+   "en": "You're a... You're a real, um... what's the word I'm looking for?",
+   "ko": "당신은... 진짜, 음... 그걸 뭐라고 하더라?",
+   "star": true
+  },
+  {
+   "start": 76.77,
+   "end": 78.05,
+   "who": "SEB",
+   "en": "\"Knight in shining armor\"?",
+   "ko": "\"백마 탄 기사\"?",
+   "star": false
+  },
+  {
+   "start": 78.53,
+   "end": 80.31,
+   "who": "MIA",
+   "en": "Weirdo. That was the word.",
+   "ko": "괴짜. 그 말이었어요.",
+   "star": false
+  }
+ ]
+}

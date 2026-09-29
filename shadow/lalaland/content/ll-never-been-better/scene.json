@@ -1,0 +1,124 @@
+{
+ "id": "ll-never-been-better",
+ "title": "Never been better. How 'bout you?",
+ "sub": "LA LA LAND · 2016",
+ "category": "일상대화",
+ "difficulty": 1,
+ "expression": "Never been better. How 'bout you?",
+ "meaning": "이보다 좋을 수 없지. 너는?",
+ "video": "never_been_better.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 2.87,
+   "who": "SEB",
+   "en": "This is Mia. Mia, Keith.",
+   "ko": "여긴 미아. 미아, 이쪽은 키스.",
+   "star": false
+  },
+  {
+   "start": 3.21,
+   "end": 4.19,
+   "who": "KEITH",
+   "en": "Hi, Mia. Nice to meet you.",
+   "ko": "안녕하세요, 미아. 반가워요.",
+   "star": false
+  },
+  {
+   "start": 4.95,
+   "end": 7.67,
+   "who": "KEITH",
+   "en": "I used to play with this guy. Went to school together.",
+   "ko": "이 친구랑 예전에 같이 연주했어요. 학교도 같이 다녔고요.",
+   "star": true
+  },
+  {
+   "start": 8.27,
+   "end": 9.27,
+   "who": "KEITH",
+   "en": "So how you been, brother?",
+   "ko": "그래서 어떻게 지냈어, 친구?",
+   "star": false
+  },
+  {
+   "start": 9.49,
+   "end": 11.63,
+   "who": "SEB",
+   "en": "Great. Never been better. How 'bout you?",
+   "ko": "좋지. 이보다 좋을 수 없어. 너는?",
+   "star": true
+  },
+  {
+   "start": 11.69,
+   "end": 13.31,
+   "who": "KEITH",
+   "en": "I been really good. Been very busy.",
+   "ko": "아주 잘 지냈어. 엄청 바빴고.",
+   "star": true
+  },
+  {
+   "start": 13.51,
+   "end": 14.31,
+   "who": "KEITH",
+   "en": "I got a new combo.",
+   "ko": "새 밴드를 꾸렸어.",
+   "star": false
+  },
+  {
+   "start": 16.25,
+   "end": 17.03,
+   "who": "KEITH",
+   "en": "We're lookin' for keys.",
+   "ko": "키보드 칠 사람 찾고 있어.",
+   "star": false
+  },
+  {
+   "start": 18.43,
+   "end": 19.77,
+   "who": "SEB",
+   "en": "Are you kidding me?",
+   "ko": "농담하냐?",
+   "star": false
+  },
+  {
+   "start": 19.91,
+   "end": 20.69,
+   "who": "KEITH",
+   "en": "No, I'm not kidding you.",
+   "ko": "아니, 농담 아니야.",
+   "star": false
+  },
+  {
+   "start": 21.25,
+   "end": 22.15,
+   "who": "SEB",
+   "en": "No, I'm good.",
+   "ko": "아니, 난 됐어.",
+   "star": false
+  },
+  {
+   "start": 22.41,
+   "end": 23.25,
+   "who": "KEITH",
+   "en": "Are you sure? It pays.",
+   "ko": "진짜? 돈 되는데.",
+   "star": false
+  },
+  {
+   "start": 26.27,
+   "end": 28.53,
+   "who": "KEITH",
+   "en": "Let's just grab a drink then. It's been too long.",
+   "ko": "그럼 술이나 한잔하자. 너무 오랜만이다.",
+   "star": true
+  },
+  {
+   "start": 29.17,
+   "end": 29.93,
+   "who": "KEITH",
+   "en": "Nice to meet you, Mia.",
+   "ko": "반가웠어요, 미아.",
+   "star": false
+  }
+ ]
+}

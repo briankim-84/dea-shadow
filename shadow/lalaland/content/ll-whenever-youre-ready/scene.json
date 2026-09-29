@@ -1,0 +1,108 @@
+{
+ "id": "ll-whenever-youre-ready",
+ "title": "Whenever you're ready",
+ "sub": "LA LA LAND · 2016",
+ "category": "면접·격식",
+ "difficulty": 1,
+ "expression": "Whenever you're ready",
+ "meaning": "준비되면 시작하세요",
+ "video": "whenever_youre_ready.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 3.57,
+   "who": "AMY",
+   "en": "Hi, Mia. I'm Amy and this is Frank.",
+   "ko": "안녕하세요, 미아. 저는 에이미고 이쪽은 프랭크예요.",
+   "star": false
+  },
+  {
+   "start": 5.37,
+   "end": 6.43,
+   "who": "AMY",
+   "en": "Glad we found you.",
+   "ko": "찾게 돼서 다행이에요.",
+   "star": true
+  },
+  {
+   "start": 9.11,
+   "end": 12.95,
+   "who": "AMY",
+   "en": "The film shoots in Paris, and we don't have a script.",
+   "ko": "영화는 파리에서 찍고, 대본은 없어요.",
+   "star": false
+  },
+  {
+   "start": 14.61,
+   "end": 15.83,
+   "who": "AMY",
+   "en": "It's gonna be a process.",
+   "ko": "같이 만들어가는 과정이 될 거예요.",
+   "star": true
+  },
+  {
+   "start": 16.41,
+   "end": 18.29,
+   "who": "AMY",
+   "en": "We're gonna build the character around the actress.",
+   "ko": "배우에 맞춰서 캐릭터를 만들 거예요.",
+   "star": true
+  },
+  {
+   "start": 18.37,
+   "end": 20.31,
+   "who": "AMY",
+   "en": "It's a 3-month rehearsal and a 4-month shoot.",
+   "ko": "리허설 3개월에 촬영 4개월이에요.",
+   "star": true
+  },
+  {
+   "start": 24.61,
+   "end": 27.85,
+   "who": "AMY",
+   "en": "And we thought that you could just tell us a story.",
+   "ko": "그래서 그냥 이야기를 하나 들려주시면 어떨까 해요.",
+   "star": false
+  },
+  {
+   "start": 29.57,
+   "end": 30.41,
+   "who": "MIA",
+   "en": "About?",
+   "ko": "어떤 거요?",
+   "star": false
+  },
+  {
+   "start": 30.45,
+   "end": 31.33,
+   "who": "AMY",
+   "en": "You can just tell us anything.",
+   "ko": "아무거나 괜찮아요.",
+   "star": false
+  },
+  {
+   "start": 32.23,
+   "end": 32.91,
+   "who": "MIA",
+   "en": "Anything?",
+   "ko": "아무거나요?",
+   "star": false
+  },
+  {
+   "start": 33.45,
+   "end": 35.41,
+   "who": "AMY",
+   "en": "Yeah, just tell us a story. You're a storyteller.",
+   "ko": "네, 그냥 이야기 하나 해주세요. 이야기꾼이시잖아요.",
+   "star": false
+  },
+  {
+   "start": 41.19,
+   "end": 42.47,
+   "who": "AMY",
+   "en": "Whenever you're ready.",
+   "ko": "준비되면 시작하세요.",
+   "star": true
+  }
+ ]
+}

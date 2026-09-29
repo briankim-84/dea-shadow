@@ -1,0 +1,196 @@
+{
+ "id": "ll-wait-and-see",
+ "title": "We're just gonna have to wait and see",
+ "sub": "LA LA LAND · 2016",
+ "category": "연애·관계",
+ "difficulty": 2,
+ "expression": "We're just gonna have to wait and see",
+ "meaning": "두고 보는 수밖에 없겠지",
+ "video": "wait_and_see.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 1.75,
+   "who": "SEB",
+   "en": "When do you find out?",
+   "ko": "결과는 언제 나와?",
+   "star": true
+  },
+  {
+   "start": 3.29,
+   "end": 4.65,
+   "who": "MIA",
+   "en": "Oh, they said the next couple days.",
+   "ko": "아, 며칠 안에 알려준대.",
+   "star": true
+  },
+  {
+   "start": 4.69,
+   "end": 8.45,
+   "who": "MIA",
+   "en": "But I'm not expecting to find anything out.",
+   "ko": "근데 연락 올 거라고 기대는 안 해.",
+   "star": true
+  },
+  {
+   "start": 8.49,
+   "end": 9.35,
+   "who": "SEB",
+   "en": "You're gonna get it.",
+   "ko": "넌 붙을 거야.",
+   "star": false
+  },
+  {
+   "start": 9.55,
+   "end": 10.69,
+   "who": "MIA",
+   "en": "I really might not.",
+   "ko": "진짜 안 될 수도 있어.",
+   "star": false
+  },
+  {
+   "start": 10.75,
+   "end": 11.55,
+   "who": "SEB",
+   "en": "Yes, you are.",
+   "ko": "붙을 거야.",
+   "star": false
+  },
+  {
+   "start": 11.63,
+   "end": 12.15,
+   "who": "MIA",
+   "en": "I hope you're not disappointed.",
+   "ko": "당신이 실망 안 했으면 좋겠어.",
+   "star": true
+  },
+  {
+   "start": 12.2,
+   "end": 15.97,
+   "who": "SEB",
+   "en": "I know. I know. I know these things.",
+   "ko": "알아. 알아. 난 이런 거 알아.",
+   "star": false
+  },
+  {
+   "start": 18.73,
+   "end": 19.79,
+   "who": "MIA",
+   "en": "Where are we?",
+   "ko": "우리 지금 어디쯤 와 있는 거야?",
+   "star": false
+  },
+  {
+   "start": 23.95,
+   "end": 24.26,
+   "who": "SEB",
+   "en": "Griffith Park.",
+   "ko": "그리피스 공원.",
+   "star": false
+  },
+  {
+   "start": 24.29,
+   "end": 26.45,
+   "who": "MIA",
+   "en": "Where... are we?",
+   "ko": "우리... 어디쯤 와 있냐고.",
+   "star": false
+  },
+  {
+   "start": 33.69,
+   "end": 34.73,
+   "who": "MIA",
+   "en": "What do we do?",
+   "ko": "우린 어떡해?",
+   "star": false
+  },
+  {
+   "start": 35.99,
+   "end": 40.29,
+   "who": "SEB",
+   "en": "I don't think we can do anything, 'cause when you get this...",
+   "ko": "할 수 있는 게 없을 것 같아. 네가 이걸 따면...",
+   "star": false
+  },
+  {
+   "start": 40.87,
+   "end": 41.91,
+   "who": "MIA",
+   "en": "If I get this.",
+   "ko": "따면이겠지.",
+   "star": false
+  },
+  {
+   "start": 41.95,
+   "end": 49.49,
+   "who": "SEB",
+   "en": "When you get this, you gotta give it everything you got. Everything.",
+   "ko": "이걸 따면, 가진 걸 전부 쏟아부어야 해. 전부.",
+   "star": true
+  },
+  {
+   "start": 50.83,
+   "end": 51.71,
+   "who": "SEB",
+   "en": "It's your dream.",
+   "ko": "네 꿈이잖아.",
+   "star": false
+  },
+  {
+   "start": 52.69,
+   "end": 53.71,
+   "who": "MIA",
+   "en": "What are you gonna do?",
+   "ko": "당신은 어떻게 할 건데?",
+   "star": false
+  },
+  {
+   "start": 54.45,
+   "end": 59.05,
+   "who": "SEB",
+   "en": "I gotta follow my own plan, you know? Stay here and get my own thing goin'.",
+   "ko": "나도 내 계획대로 가야지. 여기 남아서 내 일을 시작해야지.",
+   "star": true
+  },
+  {
+   "start": 64.35,
+   "end": 67.87,
+   "who": "SEB",
+   "en": "You're gonna be in Paris. Good jazz there.",
+   "ko": "넌 파리에 있게 될 거잖아. 거기 재즈 좋아.",
+   "star": false
+  },
+  {
+   "start": 68.81,
+   "end": 73.35,
+   "who": "SEB",
+   "en": "And you love jazz now. Right?",
+   "ko": "너 이제 재즈 좋아하잖아. 그렇지?",
+   "star": false
+  },
+  {
+   "start": 83.41,
+   "end": 88.43,
+   "who": "SEB",
+   "en": "And I guess we're just gonna have to wait and see.",
+   "ko": "그냥 두고 보는 수밖에 없겠지.",
+   "star": true
+  },
+  {
+   "start": 97.49,
+   "end": 99.07,
+   "who": "MIA",
+   "en": "I'm always gonna love you.",
+   "ko": "난 언제까지나 당신을 사랑할 거야.",
+   "star": false
+  },
+  {
+   "start": 101.07,
+   "end": 102.65,
+   "who": "SEB",
+   "en": "I'm always gonna love you, too.",
+   "ko": "나도 언제까지나 사랑할 거야.",
+   "star": false
+  }
+ ]
+}

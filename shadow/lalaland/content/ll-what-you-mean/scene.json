@@ -1,0 +1,116 @@
+{
+ "id": "ll-what-you-mean",
+ "title": "I hear what you're saying, but ~",
+ "sub": "LA LA LAND · 2016",
+ "category": "회의·업무",
+ "difficulty": 2,
+ "expression": "I hear what you're saying, but ~",
+ "meaning": "무슨 말인지는 알겠는데",
+ "video": "what_you_mean.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 3.24,
+   "who": "SEB",
+   "en": "I hear what you're saying, but I don't think you're saying what you mean.",
+   "ko": "무슨 말씀인지는 알겠는데, 진짜 하고 싶은 말은 그게 아닌 것 같아요.",
+   "star": true
+  },
+  {
+   "start": 3.27,
+   "end": 6.05,
+   "who": "BILL",
+   "en": "Yeah, I don't think you hear what I'm saying. You're fired.",
+   "ko": "아니, 넌 내 말을 못 알아듣는 것 같다. 해고야.",
+   "star": false
+  },
+  {
+   "start": 6.09,
+   "end": 7.53,
+   "who": "SEB",
+   "en": "Well, that's what you're saying, but it's not what you mean.",
+   "ko": "말은 그렇게 하셔도 속뜻은 그게 아니잖아요.",
+   "star": false
+  },
+  {
+   "start": 7.57,
+   "end": 8.43,
+   "who": "SEB",
+   "en": "What you mean is...",
+   "ko": "진짜 뜻은...",
+   "star": false
+  },
+  {
+   "start": 8.73,
+   "end": 9.41,
+   "who": "BILL",
+   "en": "You're fired.",
+   "ko": "해고라고.",
+   "star": false
+  },
+  {
+   "start": 9.99,
+   "end": 10.91,
+   "who": "SEB",
+   "en": "\"Play the set list.\"",
+   "ko": "\"곡 목록대로 쳐라\"잖아요.",
+   "star": false
+  },
+  {
+   "start": 11.95,
+   "end": 13.35,
+   "who": "BILL",
+   "en": "No, I'm saying it's too late.",
+   "ko": "아니, 이미 늦었다는 거야.",
+   "star": false
+  },
+  {
+   "start": 13.39,
+   "end": 14.03,
+   "who": "SEB",
+   "en": "It's a warning.",
+   "ko": "경고잖아요.",
+   "star": false
+  },
+  {
+   "start": 14.39,
+   "end": 15.91,
+   "who": "BILL",
+   "en": "What planet are you from?",
+   "ko": "너 어느 별에서 왔냐?",
+   "star": false
+  },
+  {
+   "start": 16.11,
+   "end": 17.51,
+   "who": "SEB",
+   "en": "Don't fire me, Bill. Don't fire me.",
+   "ko": "해고하지 마세요, 빌. 제발요.",
+   "star": false
+  },
+  {
+   "start": 17.53,
+   "end": 18.25,
+   "who": "BILL",
+   "en": "You're done. I'm sorry, Seb.",
+   "ko": "끝났어. 미안하다, 세브.",
+   "star": false
+  },
+  {
+   "start": 19.03,
+   "end": 19.83,
+   "who": "SEB",
+   "en": "It's Christmas.",
+   "ko": "크리스마스잖아요.",
+   "star": false
+  },
+  {
+   "start": 20.37,
+   "end": 23.07,
+   "who": "BILL",
+   "en": "Yeah, I see the decorations. Good luck in the new year.",
+   "ko": "그래, 장식 보이네. 새해엔 잘 되길 바란다.",
+   "star": true
+  }
+ ]
+}

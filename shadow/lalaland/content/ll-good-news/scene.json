@@ -1,0 +1,84 @@
+{
+ "id": "ll-good-news",
+ "title": "Because I have good news",
+ "sub": "LA LA LAND · 2016",
+ "category": "감정·리액션",
+ "difficulty": 1,
+ "expression": "Because I have good news",
+ "meaning": "좋은 소식이 있어서",
+ "video": "good_news.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 1.97,
+   "who": "MIA",
+   "en": "Why did you come here?",
+   "ko": "여긴 왜 왔어?",
+   "star": false
+  },
+  {
+   "start": 2.11,
+   "end": 3.41,
+   "who": "SEB",
+   "en": "Because I have good news.",
+   "ko": "좋은 소식이 있어서.",
+   "star": true
+  },
+  {
+   "start": 5.41,
+   "end": 7.45,
+   "who": "SEB",
+   "en": "Amy Brandt, the casting director?",
+   "ko": "에이미 브란트, 캐스팅 디렉터 알지?",
+   "star": false
+  },
+  {
+   "start": 8.09,
+   "end": 11.41,
+   "who": "SEB",
+   "en": "She was at your play, and she loved it.",
+   "ko": "그 사람이 네 연극 보러 왔는데, 엄청 좋아했대.",
+   "star": true
+  },
+  {
+   "start": 11.85,
+   "end": 18.43,
+   "who": "SEB",
+   "en": "And she loved it so much that she wants you to come in tomorrow and audition for this huge movie that she's got.",
+   "ko": "너무 좋아서 내일 와서 자기가 맡은 대작 영화 오디션 보래.",
+   "star": false
+  },
+  {
+   "start": 20.29,
+   "end": 25.23,
+   "who": "MIA",
+   "en": "I'm not going to that. I'm not going to that.",
+   "ko": "안 갈래. 안 가.",
+   "star": false
+  },
+  {
+   "start": 25.49,
+   "end": 27.99,
+   "who": "MIA",
+   "en": "That one's gonna be... No. That one's gonna be...",
+   "ko": "그건... 아니야. 그건...",
+   "star": false
+  },
+  {
+   "start": 28.03,
+   "end": 28.75,
+   "who": "SEB",
+   "en": "I'm sorry?",
+   "ko": "뭐라고?",
+   "star": false
+  },
+  {
+   "start": 29.33,
+   "end": 30.87,
+   "who": "MIA",
+   "en": "That will kill me.",
+   "ko": "그건 날 죽일 거야.",
+   "star": false
+  }
+ ]
+}

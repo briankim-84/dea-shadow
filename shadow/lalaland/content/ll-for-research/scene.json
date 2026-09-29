@@ -1,0 +1,132 @@
+{
+ "id": "ll-for-research",
+ "title": "You know, for research",
+ "sub": "LA LA LAND · 2016",
+ "category": "연애·관계",
+ "difficulty": 2,
+ "expression": "You know, for research",
+ "meaning": "연구 차원에서요",
+ "video": "for_research.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 1.75,
+   "who": "MIA",
+   "en": "I got a callback!",
+   "ko": "2차 오디션 연락 왔어요!",
+   "star": false
+  },
+  {
+   "start": 1.83,
+   "end": 4.91,
+   "who": "SEB",
+   "en": "What? Come on! For what?",
+   "ko": "뭐? 진짜요? 뭐로요?",
+   "star": false
+  },
+  {
+   "start": 5.11,
+   "end": 8.11,
+   "who": "MIA",
+   "en": "For a TV show. The one I was telling you about earlier.",
+   "ko": "TV 드라마요. 아까 얘기했던 거.",
+   "star": false
+  },
+  {
+   "start": 8.75,
+   "end": 10.07,
+   "who": "SEB",
+   "en": "The \"Dangerous Minds meets The O.C.\"?",
+   "ko": "그 \"위험한 아이들이 오렌지 카운티를 만나다\"?",
+   "star": false
+  },
+  {
+   "start": 11.21,
+   "end": 12.43,
+   "who": "SEB",
+   "en": "Congratulations! That's incredible!",
+   "ko": "축하해요! 대단하네요!",
+   "star": false
+  },
+  {
+   "start": 12.48,
+   "end": 13.03,
+   "who": "MIA",
+   "en": "It's really exciting.",
+   "ko": "정말 설레요.",
+   "star": false
+  },
+  {
+   "start": 13.07,
+   "end": 14.93,
+   "who": "MIA",
+   "en": "I feel like I said negative stuff about it before.",
+   "ko": "아까 제가 그 작품 험담한 것 같은데.",
+   "star": true
+  },
+  {
+   "start": 14.97,
+   "end": 16.69,
+   "who": "SEB",
+   "en": "What? It's like Rebel Without a Cause.",
+   "ko": "무슨 소리예요? 이유 없는 반항 같은 건데.",
+   "star": false
+  },
+  {
+   "start": 17.85,
+   "end": 19.15,
+   "who": "SEB",
+   "en": "\"I got the bullets!\"",
+   "ko": "\"총알은 나한테 있어!\"",
+   "star": false
+  },
+  {
+   "start": 22.85,
+   "end": 23.83,
+   "who": "SEB",
+   "en": "You've never seen it!",
+   "ko": "안 봤구나!",
+   "star": false
+  },
+  {
+   "start": 23.87,
+   "end": 24.85,
+   "who": "MIA",
+   "en": "I've never seen it.",
+   "ko": "안 봤어요.",
+   "star": false
+  },
+  {
+   "start": 24.89,
+   "end": 27.35,
+   "who": "SEB",
+   "en": "Oh, my! You know, it's playing at the Rialto.",
+   "ko": "세상에! 그거 리알토 극장에서 하고 있어요.",
+   "star": false
+  },
+  {
+   "start": 29.01,
+   "end": 32.33,
+   "who": "SEB",
+   "en": "You should go... I mean, I can take you.",
+   "ko": "가봐요... 아니, 제가 데려가 줄 수도 있고요.",
+   "star": true
+  },
+  {
+   "start": 33.31,
+   "end": 34.85,
+   "who": "SEB",
+   "en": "You know, for research.",
+   "ko": "뭐, 연구 차원에서요.",
+   "star": true
+  },
+  {
+   "start": 36.51,
+   "end": 38.71,
+   "who": "SEB",
+   "en": "Um, Monday night, 10:00.",
+   "ko": "음, 월요일 밤 10시.",
+   "star": false
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "id": "ll-mutual-decision",
+ "title": "Mutual decision, then",
+ "sub": "LA LA LAND · 2016",
+ "category": "회의·업무",
+ "difficulty": 2,
+ "expression": "Mutual decision, then",
+ "meaning": "그럼 합의한 걸로 하죠",
+ "video": "mutual_decision.mp4",
+ "sentences": [
+  {
+   "start": 0.55,
+   "end": 3.2,
+   "who": "SEB",
+   "en": "Bill. Thanks for having me back.",
+   "ko": "빌. 다시 불러줘서 고마워요.",
+   "star": true
+  },
+  {
+   "start": 4.0,
+   "end": 6.95,
+   "who": "SEB",
+   "en": "I want you to know you're lookin' at a new man, a man that's happy to be here.",
+   "ko": "알아두셨으면 해요. 지금 완전히 새사람이에요. 여기 있는 게 기쁜 사람이요.",
+   "star": true
+  },
+  {
+   "start": 7.73,
+   "end": 9.53,
+   "who": "SEB",
+   "en": "Very-easy-to-work-with man.",
+   "ko": "같이 일하기 아주 편한 사람이요.",
+   "star": false
+  },
+  {
+   "start": 9.75,
+   "end": 10.99,
+   "who": "BILL",
+   "en": "And you're going to play the set list?",
+   "ko": "그럼 정해준 곡 목록대로 칠 거지?",
+   "star": false
+  },
+  {
+   "start": 11.19,
+   "end": 15.13,
+   "who": "SEB",
+   "en": "Happy to. Even though I don't think anyone cares what I play, but, yeah.",
+   "ko": "기꺼이요. 제가 뭘 치든 아무도 신경 안 쓰는 것 같지만요.",
+   "star": false
+  },
+  {
+   "start": 15.55,
+   "end": 19.09,
+   "who": "BILL",
+   "en": "Well, if by \"anyone\" you mean anyone other than me, that would be correct.",
+   "ko": "그 \"아무도\"가 나를 뺀 사람들이라면, 맞는 말이야.",
+   "star": false
+  },
+  {
+   "start": 19.13,
+   "end": 20.75,
+   "who": "BILL",
+   "en": "I care, and I don't wanna hear the free jazz.",
+   "ko": "난 신경 써. 프리 재즈는 듣고 싶지 않아.",
+   "star": false
+  },
+  {
+   "start": 20.91,
+   "end": 27.35,
+   "who": "SEB",
+   "en": "Right. Okay. Although I thought in this town it worked on a sort of \"one for you, one for me\" type system.",
+   "ko": "네, 알겠어요. 근데 이 동네는 \"한 곡은 당신 거, 한 곡은 내 거\" 식으로 돌아가는 줄 알았는데요.",
+   "star": false
+  },
+  {
+   "start": 28.47,
+   "end": 30.03,
+   "who": "SEB",
+   "en": "How 'bout two for you, one for me?",
+   "ko": "두 곡은 사장님 거, 한 곡은 제 거 어때요?",
+   "star": true
+  },
+  {
+   "start": 31.45,
+   "end": 33.55,
+   "who": "BILL",
+   "en": "How 'bout all for you and none for me?",
+   "ko": "전부 내 거, 네 건 하나도 없는 건 어때?",
+   "star": false
+  },
+  {
+   "start": 33.59,
+   "end": 34.53,
+   "who": "SEB",
+   "en": "That's perfect, yes.",
+   "ko": "완벽하네요, 네.",
+   "star": false
+  },
+  {
+   "start": 35.77,
+   "end": 36.67,
+   "who": "SEB",
+   "en": "Mutual decision, then.",
+   "ko": "그럼 합의한 걸로 하죠.",
+   "star": true
+  },
+  {
+   "start": 36.73,
+   "end": 38.03,
+   "who": "BILL",
+   "en": "Right. Made by me.",
+   "ko": "그래. 내가 정한 거지만.",
+   "star": false
+  },
+  {
+   "start": 38.07,
+   "end": 40.41,
+   "who": "SEB",
+   "en": "Right. And I sign off on it, so...",
+   "ko": "네. 그리고 제가 승인한 거고요.",
+   "star": true
+  },
+  {
+   "start": 40.45,
+   "end": 42.05,
+   "who": "BILL",
+   "en": "Whatever. Tell yourself what you wanna know.",
+   "ko": "마음대로 생각해.",
+   "star": false
+  },
+  {
+   "start": 43.61,
+   "end": 44.89,
+   "who": "BILL",
+   "en": "Well. Welcome back.",
+   "ko": "자. 돌아온 걸 환영해.",
+   "star": false
+  }
+ ]
+}

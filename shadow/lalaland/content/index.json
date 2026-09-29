@@ -1,0 +1,331 @@
+{
+ "_readme": "라라랜드 에디션 인덱스",
+ "hero": "hero.jpg",
+ "scenes": [
+  {
+   "id": "ll-someone-to-meet",
+   "title": "I have someone I want you to meet",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "I have someone I want you to meet",
+   "meaning": "소개해주고 싶은 사람이 있어",
+   "count": 16
+  },
+  {
+   "id": "ll-low-blow",
+   "title": "Okay, low blow",
+   "sub": "LA LA LAND · 2016",
+   "category": "유머·티키타카",
+   "difficulty": 3,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Okay, low blow",
+   "meaning": "그건 반칙이지",
+   "count": 22
+  },
+  {
+   "id": "ll-mutual-decision",
+   "title": "Mutual decision, then",
+   "sub": "LA LA LAND · 2016",
+   "category": "회의·업무",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Mutual decision, then",
+   "meaning": "그럼 합의한 걸로 하죠",
+   "count": 16
+  },
+  {
+   "id": "ll-what-you-mean",
+   "title": "I hear what you're saying, but ~",
+   "sub": "LA LA LAND · 2016",
+   "category": "회의·업무",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "I hear what you're saying, but ~",
+   "meaning": "무슨 말인지는 알겠는데",
+   "count": 13
+  },
+  {
+   "id": "ll-seen-you-in-anything",
+   "title": "Have I seen you in anything?",
+   "sub": "LA LA LAND · 2016",
+   "category": "유머·티키타카",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Have I seen you in anything?",
+   "meaning": "제가 본 작품에 나오신 적 있어요?",
+   "count": 11
+  },
+  {
+   "id": "ll-saving-the-day",
+   "title": "Thank you for saving the day",
+   "sub": "LA LA LAND · 2016",
+   "category": "유머·티키타카",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Thank you for saving the day",
+   "meaning": "덕분에 살았어요",
+   "count": 27
+  },
+  {
+   "id": "ll-check-on-that",
+   "title": "Let me check on that for you",
+   "sub": "LA LA LAND · 2016",
+   "category": "회의·업무",
+   "difficulty": 1,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Let me check on that for you",
+   "meaning": "확인해 드릴게요",
+   "count": 9
+  },
+  {
+   "id": "ll-break-coming-up",
+   "title": "You don't have a break coming up, do you?",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You don't have a break coming up, do you?",
+   "meaning": "곧 쉬는 시간이거나 하진 않죠?",
+   "count": 28
+  },
+  {
+   "id": "ll-get-into-all-this",
+   "title": "How'd you get into all this?",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "How'd you get into all this?",
+   "meaning": "어쩌다 이 일을 하게 됐어요?",
+   "count": 12
+  },
+  {
+   "id": "ll-too-modest",
+   "title": "You're too modest to say it, but it's true",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You're too modest to say it, but it's true",
+   "meaning": "겸손해서 말을 안 하는 거지, 사실이잖아",
+   "count": 17
+  },
+  {
+   "id": "ll-blanket-statement",
+   "title": "It's such a blanket statement",
+   "sub": "LA LA LAND · 2016",
+   "category": "유머·티키타카",
+   "difficulty": 3,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "It's such a blanket statement",
+   "meaning": "너무 싸잡아서 하는 말이잖아요",
+   "count": 23
+  },
+  {
+   "id": "ll-not-on-my-watch",
+   "title": "Not on my watch",
+   "sub": "LA LA LAND · 2016",
+   "category": "유머·티키타카",
+   "difficulty": 3,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Not on my watch",
+   "meaning": "내가 있는 한 그렇겐 안 돼",
+   "count": 15
+  },
+  {
+   "id": "ll-for-research",
+   "title": "You know, for research",
+   "sub": "LA LA LAND · 2016",
+   "category": "연애·관계",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You know, for research",
+   "meaning": "연구 차원에서요",
+   "count": 15
+  },
+  {
+   "id": "ll-never-been-better",
+   "title": "Never been better. How 'bout you?",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 1,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Never been better. How 'bout you?",
+   "meaning": "이보다 좋을 수 없지. 너는?",
+   "count": 14
+  },
+  {
+   "id": "ll-refuse-to",
+   "title": "You can let them, but you refuse to",
+   "sub": "LA LA LAND · 2016",
+   "category": "일상대화",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You can let them, but you refuse to",
+   "meaning": "할 수 있는데 안 하겠다는 거지",
+   "count": 21
+  },
+  {
+   "id": "ll-heres-the-deal",
+   "title": "Here's the deal",
+   "sub": "LA LA LAND · 2016",
+   "category": "회의·업무",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Here's the deal",
+   "meaning": "자, 얘기하자면 이래",
+   "count": 8
+  },
+  {
+   "id": "ll-holding-onto-the-past",
+   "title": "You're holding onto the past",
+   "sub": "LA LA LAND · 2016",
+   "category": "회의·업무",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You're holding onto the past",
+   "meaning": "넌 과거에 매달려 있어",
+   "count": 12
+  },
+  {
+   "id": "ll-havent-heard-from-you",
+   "title": "I haven't heard from you in a little while",
+   "sub": "LA LA LAND · 2016",
+   "category": "전화·컨콜",
+   "difficulty": 1,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "I haven't heard from you in a little while",
+   "meaning": "한동안 연락이 없어서",
+   "count": 3
+  },
+  {
+   "id": "ll-bucket-list",
+   "title": "You can knock that off your bucket list",
+   "sub": "LA LA LAND · 2016",
+   "category": "연애·관계",
+   "difficulty": 3,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "You can knock that off your bucket list",
+   "meaning": "버킷리스트에서 하나 지울 수 있잖아",
+   "count": 27
+  },
+  {
+   "id": "ll-thought-it-through",
+   "title": "I hadn't really thought it through",
+   "sub": "LA LA LAND · 2016",
+   "category": "연애·관계",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "I hadn't really thought it through",
+   "meaning": "깊이 생각 안 해봤어",
+   "count": 21
+  },
+  {
+   "id": "ll-trying-to-reach",
+   "title": "I'm trying to reach ~",
+   "sub": "LA LA LAND · 2016",
+   "category": "전화·컨콜",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "I'm trying to reach ~",
+   "meaning": "~와 통화하려고 하는데요",
+   "count": 8
+  },
+  {
+   "id": "ll-good-news",
+   "title": "Because I have good news",
+   "sub": "LA LA LAND · 2016",
+   "category": "감정·리액션",
+   "difficulty": 1,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Because I have good news",
+   "meaning": "좋은 소식이 있어서",
+   "count": 9
+  },
+  {
+   "id": "ll-pipe-dream",
+   "title": "It's like a pipe dream for me",
+   "sub": "LA LA LAND · 2016",
+   "category": "감정·리액션",
+   "difficulty": 3,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "It's like a pipe dream for me",
+   "meaning": "나한텐 헛된 꿈 같은 거야",
+   "count": 25
+  },
+  {
+   "id": "ll-whenever-youre-ready",
+   "title": "Whenever you're ready",
+   "sub": "LA LA LAND · 2016",
+   "category": "면접·격식",
+   "difficulty": 1,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "Whenever you're ready",
+   "meaning": "준비되면 시작하세요",
+   "count": 12
+  },
+  {
+   "id": "ll-wait-and-see",
+   "title": "We're just gonna have to wait and see",
+   "sub": "LA LA LAND · 2016",
+   "category": "연애·관계",
+   "difficulty": 2,
+   "tags": [
+    "LALALAND"
+   ],
+   "expression": "We're just gonna have to wait and see",
+   "meaning": "두고 보는 수밖에 없겠지",
+   "count": 23
+  }
+ ]
+}
