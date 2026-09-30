@@ -9,7 +9,7 @@
  "video": "heres_the_deal.mp4",
  "sentences": [
   {
-   "start": 0.55,
+   "start": 0.1,
    "end": 3.41,
    "who": "KEITH",
    "en": "Sebastian. Come on in, man.",
@@ -17,7 +17,7 @@
    "star": false
   },
   {
-   "start": 5.13,
+   "start": 5.07,
    "end": 6.11,
    "who": "KEITH",
    "en": "Thanks for comin'.",
@@ -26,14 +26,14 @@
   },
   {
    "start": 6.15,
-   "end": 7.15,
+   "end": 7.18,
    "who": "SEB",
    "en": "Thanks for having me.",
    "ko": "불러줘서 고마워.",
    "star": true
   },
   {
-   "start": 7.19,
+   "start": 7.21,
    "end": 8.39,
    "who": "KEITH",
    "en": "Wasn't sure I'd see you today.",
@@ -41,15 +41,15 @@
    "star": false
   },
   {
-   "start": 9.97,
-   "end": 11.17,
+   "start": 9.52,
+   "end": 11.25,
    "who": "KEITH",
    "en": "So... Here's the deal.",
    "ko": "자... 얘기하자면 이래.",
    "star": true
   },
   {
-   "start": 11.63,
+   "start": 11.55,
    "end": 14.69,
    "who": "KEITH",
    "en": "We got distribution with Universal. We've got our own imprint.",
@@ -58,14 +58,14 @@
   },
   {
    "start": 14.73,
-   "end": 15.61,
+   "end": 15.65,
    "who": "KEITH",
    "en": "About to go on the road.",
    "ko": "곧 투어 나가.",
    "star": false
   },
   {
-   "start": 16.37,
+   "start": 16.09,
    "end": 22.01,
    "who": "KEITH",
    "en": "Uh, we can pay you 1,000 bucks a week, plus a cut of the ticket revenue and merchandising. Sound good?",

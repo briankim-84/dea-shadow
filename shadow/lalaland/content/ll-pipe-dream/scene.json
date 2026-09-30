@@ -9,40 +9,40 @@
  "video": "pipe_dream.mp4",
  "sentences": [
   {
-   "start": 0.55,
-   "end": 1.43,
+   "start": 0.45,
+   "end": 1.54,
    "who": "SEB",
    "en": "Tell me why you're not going.",
    "ko": "왜 안 가는지 말해봐.",
    "star": false
   },
   {
-   "start": 1.47,
-   "end": 8.19,
+   "start": 1.57,
+   "end": 8.12,
    "who": "MIA",
    "en": "Because. Because... I've been to a million auditions, and the same thing happens every time where I get interrupted because someone wants to get a sandwich!",
    "ko": "그게. 그게... 오디션을 수도 없이 봤는데 매번 똑같아. 누가 샌드위치 먹고 싶다고 중간에 끊겨!",
    "star": true
   },
   {
-   "start": 8.27,
-   "end": 10.91,
+   "start": 8.15,
+   "end": 10.89,
    "who": "MIA",
    "en": "Or I'm crying, and they start laughing!",
    "ko": "아니면 난 울고 있는데 사람들이 웃기 시작하고!",
    "star": false
   },
   {
-   "start": 10.97,
-   "end": 17.43,
+   "start": 10.92,
+   "end": 17.4,
    "who": "MIA",
    "en": "Or there's people sitting in the waiting room, and they're like me, but prettier and better at the...",
    "ko": "아니면 대기실에 앉아 있는 사람들이 나랑 비슷한데, 더 예쁘고 더 잘...",
    "star": false
   },
   {
-   "start": 17.47,
-   "end": 18.81,
+   "start": 17.43,
+   "end": 18.87,
    "who": "MIA",
    "en": "Because maybe I'm not good enough!",
    "ko": "어쩌면 내가 부족한 걸지도 몰라!",
@@ -50,39 +50,39 @@
   },
   {
    "start": 18.97,
-   "end": 19.83,
+   "end": 19.9,
    "who": "SEB",
    "en": "Yes, you are.",
    "ko": "아니, 충분해.",
    "star": false
   },
   {
-   "start": 19.87,
-   "end": 22.71,
+   "start": 19.93,
+   "end": 22.77,
    "who": "MIA",
    "en": "No... No, maybe I'm not.",
    "ko": "아니... 아니, 부족할지도 몰라.",
    "star": false
   },
   {
-   "start": 22.75,
-   "end": 24.35,
+   "start": 22.8,
+   "end": 24.41,
    "who": "SEB",
    "en": "Yes, you are.",
    "ko": "충분하다니까.",
    "star": false
   },
   {
-   "start": 24.39,
-   "end": 25.09,
+   "start": 24.44,
+   "end": 25.15,
    "who": "MIA",
    "en": "Maybe I'm not.",
    "ko": "부족할지도.",
    "star": false
   },
   {
-   "start": 25.13,
-   "end": 25.65,
+   "start": 25.18,
+   "end": 25.71,
    "who": "SEB",
    "en": "You are.",
    "ko": "충분해.",
@@ -90,62 +90,62 @@
   },
   {
    "start": 27.95,
-   "end": 35.27,
+   "end": 35.39,
    "who": "MIA",
    "en": "Maybe I'm one of those people that has always wanted to do it, but it's like a pipe dream for me, you know?",
    "ko": "어쩌면 난 늘 하고 싶어만 하는 사람 중 하나일지도 몰라. 나한텐 그냥 헛된 꿈 같은 거.",
    "star": true
   },
   {
-   "start": 35.31,
-   "end": 39.75,
+   "start": 35.42,
+   "end": 39.77,
    "who": "MIA",
    "en": "And then, you said it, you change your dreams, and then you grow up.",
    "ko": "당신도 그랬잖아. 꿈을 바꾸고, 그렇게 어른이 되는 거라고.",
    "star": false
   },
   {
-   "start": 39.93,
-   "end": 42.13,
+   "start": 39.8,
+   "end": 42.02,
    "who": "MIA",
    "en": "Maybe I'm one of those people, and I'm not supposed to.",
    "ko": "어쩌면 난 그런 사람이고, 이건 내 길이 아닌 거야.",
    "star": false
   },
   {
-   "start": 42.19,
-   "end": 46.49,
+   "start": 42.05,
+   "end": 46.48,
    "who": "MIA",
    "en": "And I can go back to school, and I can find something else I'm supposed to do.",
    "ko": "학교로 돌아가서 내가 해야 할 다른 일을 찾을 수도 있어.",
    "star": false
   },
   {
-   "start": 46.77,
-   "end": 51.93,
+   "start": 46.51,
+   "end": 52.01,
    "who": "MIA",
    "en": "'Cause I left to do that, and it's been six years, and I don't want to do it anymore.",
    "ko": "이거 하려고 떠났는데 벌써 6년이야. 이제 더는 하고 싶지 않아.",
    "star": false
   },
   {
-   "start": 60.51,
-   "end": 61.95,
+   "start": 60.06,
+   "end": 62.01,
    "who": "SEB",
    "en": "Why don't you want to do it anymore?",
    "ko": "왜 더는 하기 싫은데?",
    "star": false
   },
   {
-   "start": 64.65,
-   "end": 66.47,
+   "start": 64.45,
+   "end": 66.57,
    "who": "MIA",
    "en": "'Cause I think it hurts a little bit too much.",
    "ko": "너무 아픈 것 같아서.",
    "star": true
   },
   {
-   "start": 69.21,
+   "start": 68.76,
    "end": 70.13,
    "who": "SEB",
    "en": "You're a baby.",
@@ -154,14 +154,14 @@
   },
   {
    "start": 71.67,
-   "end": 73.39,
+   "end": 73.49,
    "who": "MIA",
    "en": "I'm not a baby. I'm trying to grow up.",
    "ko": "애기 아니야. 어른이 되려는 거야.",
    "star": false
   },
   {
-   "start": 73.43,
+   "start": 73.52,
    "end": 74.71,
    "who": "SEB",
    "en": "You are. You're crying like a baby.",
@@ -170,7 +170,7 @@
   },
   {
    "start": 75.33,
-   "end": 76.79,
+   "end": 76.85,
    "who": "SEB",
    "en": "You have an audition tomorrow at 5:30.",
    "ko": "내일 5시 반에 오디션 있어.",
@@ -194,7 +194,7 @@
   },
   {
    "start": 84.87,
-   "end": 86.29,
+   "end": 86.33,
    "who": "MIA",
    "en": "How'd you find me here?",
    "ko": "여기 있는 건 어떻게 알았어?",
@@ -202,7 +202,7 @@
   },
   {
    "start": 87.65,
-   "end": 88.99,
+   "end": 89.09,
    "who": "SEB",
    "en": "The house in front of the library.",
    "ko": "도서관 앞 집.",

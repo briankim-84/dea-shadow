@@ -9,24 +9,24 @@
  "video": "seen_you_in_anything.mp4",
  "sentences": [
   {
-   "start": 0.55,
-   "end": 2.43,
+   "start": 0.37,
+   "end": 2.48,
    "who": "SEB",
    "en": "So you're an actress. I thought you looked familiar.",
    "ko": "배우셨구나. 어쩐지 낯이 익더라.",
    "star": false
   },
   {
-   "start": 2.47,
-   "end": 3.59,
+   "start": 2.51,
+   "end": 3.67,
    "who": "SEB",
    "en": "Have I seen you in anything?",
    "ko": "제가 본 작품에 나오신 적 있어요?",
    "star": true
   },
   {
-   "start": 5.05,
-   "end": 8.73,
+   "start": 4.6,
+   "end": 8.83,
    "who": "MIA",
    "en": "Uh... coffee shop on the Warner Bros. lot. That's a classic.",
    "ko": "음... 워너브라더스 촬영소 안 커피숍. 명작이죠.",
@@ -34,23 +34,23 @@
   },
   {
    "start": 8.89,
-   "end": 10.29,
+   "end": 10.44,
    "who": "SEB",
    "en": "Oh, I see. You're a barista.",
    "ko": "아, 그렇구나. 바리스타시네요.",
    "star": false
   },
   {
-   "start": 10.33,
-   "end": 13.85,
+   "start": 10.47,
+   "end": 14.01,
    "who": "SEB",
    "en": "And I can see how you could then look down on me from all the way up there.",
    "ko": "그렇게 높은 데서 저를 내려다보실 만하네요.",
    "star": false
   },
   {
-   "start": 13.89,
-   "end": 15.09,
+   "start": 14.04,
+   "end": 15.29,
    "who": "BANDMATE",
    "en": "Time to do the next set.",
    "ko": "다음 순서 할 시간이야.",
@@ -58,31 +58,31 @@
   },
   {
    "start": 17.03,
-   "end": 20.65,
+   "end": 20.85,
    "who": "SEB",
    "en": "He doesn't... I don't... he doesn't tell me what to do.",
    "ko": "저 사람이... 난... 저 사람이 나한테 이래라저래라 하는 거 아니에요.",
    "star": true
   },
   {
-   "start": 20.69,
-   "end": 22.09,
+   "start": 20.88,
+   "end": 22.06,
    "who": "MIA",
    "en": "He just told you what to do.",
    "ko": "방금 이래라저래라 했잖아요.",
    "star": false
   },
   {
-   "start": 22.13,
-   "end": 25.15,
+   "start": 22.09,
+   "end": 25.25,
    "who": "SEB",
    "en": "I know. I let him. What's your name?",
    "ko": "알아요. 제가 봐준 거예요. 이름이 뭐예요?",
    "star": false
   },
   {
-   "start": 25.27,
-   "end": 25.63,
+   "start": 25.28,
+   "end": 25.75,
    "who": "MIA",
    "en": "Mia.",
    "ko": "미아요.",
@@ -90,7 +90,7 @@
   },
   {
    "start": 27.35,
-   "end": 29.67,
+   "end": 29.71,
    "who": "SEB",
    "en": "Guess I'll see you in the movies.",
    "ko": "그럼 영화에서 뵙죠.",

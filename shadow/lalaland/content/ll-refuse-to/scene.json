@@ -10,7 +10,7 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 2.27,
+   "end": 2.31,
    "who": "MIA",
    "en": "I made you something.",
    "ko": "당신 주려고 뭐 좀 만들었어.",
@@ -18,7 +18,7 @@
   },
   {
    "start": 2.57,
-   "end": 3.11,
+   "end": 3.15,
    "who": "SEB",
    "en": "For what?",
    "ko": "뭐에 쓰라고?",
@@ -26,7 +26,7 @@
   },
   {
    "start": 3.41,
-   "end": 4.61,
+   "end": 4.75,
    "who": "MIA",
    "en": "For your club.",
    "ko": "당신 클럽.",
@@ -34,22 +34,22 @@
   },
   {
    "start": 7.45,
-   "end": 8.53,
+   "end": 8.64,
    "who": "SEB",
    "en": "Why does it say \"Seb's\"?",
    "ko": "왜 \"세브스\"라고 써 있어?",
    "star": false
   },
   {
-   "start": 8.63,
-   "end": 11.97,
+   "start": 8.67,
+   "end": 12.05,
    "who": "MIA",
    "en": "'Cause I think you should call it \"Seb's.\" 'Cause no one will come to \"Chicken on a Stick.\"",
    "ko": "이름을 \"세브스\"로 해야 할 것 같아서. \"치킨 꼬치\"엔 아무도 안 올 테니까.",
    "star": false
   },
   {
-   "start": 12.69,
+   "start": 12.61,
    "end": 14.67,
    "who": "SEB",
    "en": "Is that a music note as an apostrophe?",
@@ -57,40 +57,40 @@
    "star": false
   },
   {
-   "start": 15.13,
-   "end": 15.71,
+   "start": 14.95,
+   "end": 15.79,
    "who": "SEB",
    "en": "That's pretty cool.",
    "ko": "꽤 멋지네.",
    "star": false
   },
   {
-   "start": 16.07,
-   "end": 20.37,
+   "start": 15.85,
+   "end": 20.48,
    "who": "SEB",
    "en": "It's gotta be \"Chicken on a Stick,\" because Charlie Parker got his nickname...",
    "ko": "그래도 \"치킨 꼬치\"여야 해. 찰리 파커가 별명을 얻은 게...",
    "star": false
   },
   {
-   "start": 20.43,
-   "end": 24.91,
+   "start": 20.51,
+   "end": 24.95,
    "who": "MIA",
    "en": "I know, because he loved chicken. That's why they called him \"Bird.\"",
    "ko": "알아, 치킨을 좋아해서잖아. 그래서 \"버드\"라고 불렀고.",
    "star": false
   },
   {
-   "start": 25.73,
-   "end": 28.77,
+   "start": 25.69,
+   "end": 28.75,
    "who": "SEB",
    "en": "So I'm gonna have chicken, beer, jazz. \"Chicken on a Stick.\"",
    "ko": "그러니까 치킨, 맥주, 재즈. \"치킨 꼬치.\"",
    "star": false
   },
   {
-   "start": 28.81,
-   "end": 32.13,
+   "start": 28.78,
+   "end": 32.18,
    "who": "MIA",
    "en": "I know. You should drop the chicken and just have drinks and jazz, and also...",
    "ko": "알아. 치킨은 빼고 술이랑 재즈만 하는 게 좋겠어. 그리고...",
@@ -98,22 +98,22 @@
   },
   {
    "start": 32.21,
-   "end": 33.01,
+   "end": 33.05,
    "who": "SEB",
    "en": "I'm not droppin' the chicken.",
    "ko": "치킨은 안 빼.",
    "star": false
   },
   {
-   "start": 33.05,
-   "end": 36.83,
+   "start": 33.08,
+   "end": 36.89,
    "who": "MIA",
    "en": "You could maybe do it somewhere else. Find a new spot.",
    "ko": "다른 데서 해도 되잖아. 새 자리를 찾아봐.",
    "star": false
   },
   {
-   "start": 36.87,
+   "start": 36.92,
    "end": 37.91,
    "who": "SEB",
    "en": "It's gotta be the Van Beek.",
@@ -122,15 +122,15 @@
   },
   {
    "start": 37.95,
-   "end": 39.55,
+   "end": 39.59,
    "who": "MIA",
    "en": "Well, it doesn't have to be the Van Beek.",
    "ko": "꼭 밴 빅일 필요는 없잖아.",
    "star": false
   },
   {
-   "start": 39.59,
-   "end": 43.41,
+   "start": 39.62,
+   "end": 43.45,
    "who": "SEB",
    "en": "I can't let them samba all over its history. I can't do it.",
    "ko": "그 역사를 삼바로 짓밟게 둘 순 없어. 못 해.",
@@ -138,15 +138,15 @@
   },
   {
    "start": 43.77,
-   "end": 46.59,
+   "end": 46.69,
    "who": "MIA",
    "en": "You can let them, but you refuse to.",
    "ko": "둘 수 있는데 안 하겠다는 거지.",
    "star": true
   },
   {
-   "start": 46.63,
-   "end": 51.89,
+   "start": 46.72,
+   "end": 51.95,
    "who": "SEB",
    "en": "Your play's incredible. You know, the whole world from your bedroom.",
    "ko": "네 연극 정말 대단해. 네 방 안에서 세상 전체를 그려내잖아.",
@@ -154,22 +154,22 @@
   },
   {
    "start": 53.07,
-   "end": 56.31,
+   "end": 56.37,
    "who": "SEB",
    "en": "What else do they want? Who's doing that?",
    "ko": "사람들이 뭘 더 바라겠어? 누가 그런 걸 해?",
    "star": false
   },
   {
-   "start": 57.37,
-   "end": 58.15,
+   "start": 57.31,
+   "end": 58.1,
    "who": "MIA",
    "en": "I'm doing that.",
    "ko": "내가 하지.",
    "star": false
   },
   {
-   "start": 58.19,
+   "start": 58.13,
    "end": 58.91,
    "who": "SEB",
    "en": "You're doing that.",

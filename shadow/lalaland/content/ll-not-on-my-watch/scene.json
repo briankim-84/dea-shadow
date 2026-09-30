@@ -10,39 +10,39 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 5.07,
+   "end": 5.15,
    "who": "SEB",
    "en": "Okay, okay. So I think that's part of the problem, is that you can't hear it, you know? You have to see it.",
    "ko": "그래요. 그게 문제의 일부인 것 같아요. 재즈는 듣기만 하면 안 돼요. 봐야 해요.",
    "star": true
   },
   {
-   "start": 5.11,
-   "end": 7.39,
+   "start": 5.18,
+   "end": 7.77,
    "who": "SEB",
    "en": "You have to see what's at stake. I mean, look at these fellas.",
    "ko": "뭐가 걸려 있는지 봐야 해요. 저 사람들 봐요.",
    "star": false
   },
   {
-   "start": 7.79,
-   "end": 10.19,
+   "start": 7.8,
+   "end": 10.11,
    "who": "SEB",
    "en": "Look at the sax player right now.",
    "ko": "지금 색소폰 연주자 봐요.",
    "star": false
   },
   {
-   "start": 10.23,
-   "end": 12.25,
+   "start": 10.14,
+   "end": 12.26,
    "who": "SEB",
    "en": "He just hijacked the song. He's on his own trip.",
    "ko": "곡을 가로채버렸어요. 자기 세계에 빠졌죠.",
    "star": false
   },
   {
-   "start": 12.45,
-   "end": 15.71,
+   "start": 12.29,
+   "end": 15.81,
    "who": "SEB",
    "en": "Every one of these guys is composing, they're rearranging, they're writing.",
    "ko": "한 명 한 명이 다 작곡하고, 편곡하고, 쓰고 있어요.",
@@ -57,48 +57,48 @@
    "star": false
   },
   {
-   "start": 18.35,
-   "end": 20.49,
+   "start": 17.9,
+   "end": 20.51,
    "who": "SEB",
    "en": "And now look, the trumpet player. He's got his own idea.",
    "ko": "이제 트럼펫 봐요. 자기만의 생각이 있죠.",
    "star": false
   },
   {
-   "start": 20.73,
-   "end": 24.39,
+   "start": 20.61,
+   "end": 24.42,
    "who": "SEB",
    "en": "And so, it's conflict, and it's compromise, and it's just...",
    "ko": "그러니까 이건 충돌이고, 타협이고...",
    "star": false
   },
   {
-   "start": 24.43,
-   "end": 29.93,
+   "start": 24.45,
+   "end": 29.99,
    "who": "SEB",
    "en": "It's new every time. It's brand-new every night. It's very, very exciting.",
    "ko": "매번 새로워요. 밤마다 완전히 새로워요. 정말 짜릿하죠.",
    "star": false
   },
   {
-   "start": 37.13,
-   "end": 41.77,
+   "start": 36.68,
+   "end": 41.78,
    "who": "SEB",
    "en": "And it's dying. It's dying, Mia. It's dying on the vine.",
    "ko": "그런데 죽어가고 있어요. 죽어가고 있다고요, 미아. 시들어가고 있어요.",
    "star": false
   },
   {
-   "start": 42.21,
-   "end": 45.29,
+   "start": 41.81,
+   "end": 45.35,
    "who": "SEB",
    "en": "And the world says, \"Let it die. It had its time.\"",
    "ko": "세상은 \"죽게 둬. 한때였잖아\"라고 하죠.",
    "star": false
   },
   {
-   "start": 45.65,
-   "end": 46.83,
+   "start": 45.57,
+   "end": 46.93,
    "who": "SEB",
    "en": "Well, not on my watch.",
    "ko": "내가 있는 한 그렇겐 안 되죠.",
@@ -106,7 +106,7 @@
   },
   {
    "start": 48.57,
-   "end": 49.77,
+   "end": 49.85,
    "who": "MIA",
    "en": "What are you gonna do?",
    "ko": "어떻게 할 건데요?",
@@ -114,7 +114,7 @@
   },
   {
    "start": 50.13,
-   "end": 51.35,
+   "end": 51.45,
    "who": "SEB",
    "en": "I'm gonna have my own club.",
    "ko": "제 클럽을 차릴 거예요.",

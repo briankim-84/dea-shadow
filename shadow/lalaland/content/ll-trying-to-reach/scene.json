@@ -18,46 +18,46 @@
   },
   {
    "start": 4.71,
-   "end": 5.23,
+   "end": 5.25,
    "who": "SEB",
    "en": "Wrong number.",
    "ko": "잘못 거셨어요.",
    "star": false
   },
   {
-   "start": 6.05,
-   "end": 8.07,
+   "start": 5.97,
+   "end": 8.14,
    "who": "JANE",
    "en": "She's not answering her cell. I was told I might find her here.",
    "ko": "휴대폰을 안 받으셔서요. 이 번호로 연락될 수도 있다고 들었어요.",
    "star": true
   },
   {
-   "start": 8.1,
-   "end": 8.89,
+   "start": 8.16,
+   "end": 8.94,
    "who": "SEB",
    "en": "Not anymore.",
    "ko": "이제는 아니에요.",
    "star": false
   },
   {
-   "start": 9.67,
-   "end": 11.25,
+   "start": 9.22,
+   "end": 11.32,
    "who": "JANE",
    "en": "Okay, well, if you do talk to her...",
    "ko": "그럼, 혹시 통화하시게 되면...",
    "star": false
   },
   {
-   "start": 11.29,
-   "end": 11.74,
+   "start": 11.35,
+   "end": 11.86,
    "who": "SEB",
    "en": "I won't.",
    "ko": "안 할 거예요.",
    "star": false
   },
   {
-   "start": 11.77,
+   "start": 11.89,
    "end": 13.99,
    "who": "JANE",
    "en": "...could you tell her Jane at Amy Brandt Casting is trying to reach her?",
@@ -65,7 +65,7 @@
    "star": true
   },
   {
-   "start": 20.95,
+   "start": 20.25,
    "end": 21.49,
    "who": "SEB",
    "en": "Casting?",

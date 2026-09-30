@@ -10,23 +10,23 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 4.07,
+   "end": 4.15,
    "who": "MIA",
    "en": "I should probably tell you something now, just to get it out of the way.",
    "ko": "지금 하나 털어놓는 게 좋을 것 같아요. 미리 말해두게요.",
    "star": true
   },
   {
-   "start": 4.11,
-   "end": 5.01,
+   "start": 4.18,
+   "end": 5.11,
    "who": "MIA",
    "en": "I hate jazz.",
    "ko": "저 재즈 싫어해요.",
    "star": false
   },
   {
-   "start": 7.81,
-   "end": 8.61,
+   "start": 7.36,
+   "end": 8.65,
    "who": "MIA",
    "en": "Are you okay?",
    "ko": "괜찮아요?",
@@ -34,7 +34,7 @@
   },
   {
    "start": 8.99,
-   "end": 10.39,
+   "end": 10.43,
    "who": "SEB",
    "en": "What do you mean, you hate jazz?",
    "ko": "재즈를 싫어한다니 무슨 말이에요?",
@@ -42,14 +42,14 @@
   },
   {
    "start": 11.41,
-   "end": 13.13,
+   "end": 13.2,
    "who": "MIA",
    "en": "It just means that when I listen to it, I don't like it.",
    "ko": "들으면 좋지가 않다는 뜻이죠.",
    "star": false
   },
   {
-   "start": 13.17,
+   "start": 13.23,
    "end": 15.35,
    "who": "SEB",
    "en": "Yeah, but it's such a blanket statement you don't like jazz.",
@@ -58,7 +58,7 @@
   },
   {
    "start": 16.23,
-   "end": 17.55,
+   "end": 17.77,
    "who": "SEB",
    "en": "What are you doing right now?",
    "ko": "지금 뭐 해요?",
@@ -74,31 +74,31 @@
   },
   {
    "start": 44.47,
-   "end": 47.73,
+   "end": 47.95,
    "who": "SEB",
    "en": "They don't have context, they don't know where it comes from.",
    "ko": "맥락을 모르는 거예요. 어디서 왔는지 모르는 거죠.",
    "star": false
   },
   {
-   "start": 48.43,
-   "end": 54.65,
+   "start": 48.39,
+   "end": 54.68,
    "who": "SEB",
    "en": "Jazz was born in a little flophouse in New Orleans, and it's just because people were crammed in there,",
    "ko": "재즈는 뉴올리언스의 작은 싸구려 여인숙에서 태어났어요. 사람들이 거기 빽빽하게 모여 있었는데,",
    "star": false
   },
   {
-   "start": 54.69,
-   "end": 57.13,
+   "start": 54.71,
+   "end": 57.2,
    "who": "SEB",
    "en": "they spoke five different languages, they couldn't talk to each other.",
    "ko": "다섯 가지 언어를 써서 서로 말이 안 통했어요.",
    "star": false
   },
   {
-   "start": 57.17,
-   "end": 60.39,
+   "start": 57.23,
+   "end": 60.45,
    "who": "SEB",
    "en": "The only way they could communicate was with jazz.",
    "ko": "서로 통할 수 있는 유일한 방법이 재즈였죠.",
@@ -106,7 +106,7 @@
   },
   {
    "start": 61.15,
-   "end": 62.17,
+   "end": 62.25,
    "who": "MIA",
    "en": "Yeah, but what about Kenny G?",
    "ko": "그래도 케니 G는요?",
@@ -114,15 +114,15 @@
   },
   {
    "start": 63.61,
-   "end": 67.31,
+   "end": 67.27,
    "who": "MIA",
    "en": "What about Kenny G? I mean, what about elevator music?",
    "ko": "케니 G는 어떻고요? 엘리베이터 음악은요?",
    "star": false
   },
   {
-   "start": 67.59,
-   "end": 70.11,
+   "start": 67.3,
+   "end": 70.21,
    "who": "MIA",
    "en": "You know, jazz music that I know?",
    "ko": "제가 아는 재즈 음악 있잖아요.",
@@ -138,22 +138,22 @@
   },
   {
    "start": 71.17,
-   "end": 74.33,
+   "end": 74.44,
    "who": "MIA",
    "en": "From my life? I just find it relaxing.",
    "ko": "제가 살면서 들어온 거요. 그냥 편안하던데요.",
    "star": false
   },
   {
-   "start": 74.57,
-   "end": 76.71,
+   "start": 74.47,
+   "end": 76.73,
    "who": "SEB",
    "en": "It's not relaxing. It's not, it's not.",
    "ko": "편안한 게 아니에요. 아니라니까요.",
    "star": false
   },
   {
-   "start": 77.11,
+   "start": 76.76,
    "end": 80.01,
    "who": "SEB",
    "en": "Sidney Bechet shot somebody because they told him he played a wrong note.",
@@ -162,31 +162,31 @@
   },
   {
    "start": 80.05,
-   "end": 81.31,
+   "end": 81.51,
    "who": "SEB",
    "en": "That's hardly relaxing.",
    "ko": "그게 편안할 리가 없죠.",
    "star": false
   },
   {
-   "start": 81.35,
-   "end": 84.83,
+   "start": 81.54,
+   "end": 84.95,
    "who": "MIA",
    "en": "Yeah, but where I grew up there was this station called K-jazz 103.",
    "ko": "그래도 제가 자란 동네엔 K재즈 103이라는 방송이 있었어요.",
    "star": false
   },
   {
-   "start": 85.41,
-   "end": 88.89,
+   "start": 85.29,
+   "end": 88.97,
    "who": "MIA",
    "en": "And people would just put on that station when they had a cocktail party...",
    "ko": "사람들이 칵테일 파티 할 때 그 채널을 틀어놓곤 했어요.",
    "star": false
   },
   {
-   "start": 89.55,
-   "end": 92.17,
+   "start": 89.51,
+   "end": 92.31,
    "who": "MIA",
    "en": "And everyone would kinda just talk over it.",
    "ko": "그리고 다들 그 위로 그냥 떠들었죠.",

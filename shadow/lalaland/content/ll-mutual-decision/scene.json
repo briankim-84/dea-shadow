@@ -17,8 +17,8 @@
    "star": true
   },
   {
-   "start": 4.0,
-   "end": 6.95,
+   "start": 3.66,
+   "end": 7.0,
    "who": "SEB",
    "en": "I want you to know you're lookin' at a new man, a man that's happy to be here.",
    "ko": "알아두셨으면 해요. 지금 완전히 새사람이에요. 여기 있는 게 기쁜 사람이요.",
@@ -26,22 +26,22 @@
   },
   {
    "start": 7.73,
-   "end": 9.53,
+   "end": 9.61,
    "who": "SEB",
    "en": "Very-easy-to-work-with man.",
    "ko": "같이 일하기 아주 편한 사람이요.",
    "star": false
   },
   {
-   "start": 9.75,
-   "end": 10.99,
+   "start": 9.69,
+   "end": 10.94,
    "who": "BILL",
    "en": "And you're going to play the set list?",
    "ko": "그럼 정해준 곡 목록대로 칠 거지?",
    "star": false
   },
   {
-   "start": 11.19,
+   "start": 10.97,
    "end": 15.13,
    "who": "SEB",
    "en": "Happy to. Even though I don't think anyone cares what I play, but, yeah.",
@@ -49,24 +49,24 @@
    "star": false
   },
   {
-   "start": 15.55,
-   "end": 19.09,
+   "start": 15.27,
+   "end": 19.14,
    "who": "BILL",
    "en": "Well, if by \"anyone\" you mean anyone other than me, that would be correct.",
    "ko": "그 \"아무도\"가 나를 뺀 사람들이라면, 맞는 말이야.",
    "star": false
   },
   {
-   "start": 19.13,
-   "end": 20.75,
+   "start": 19.17,
+   "end": 20.7,
    "who": "BILL",
    "en": "I care, and I don't wanna hear the free jazz.",
    "ko": "난 신경 써. 프리 재즈는 듣고 싶지 않아.",
    "star": false
   },
   {
-   "start": 20.91,
-   "end": 27.35,
+   "start": 20.73,
+   "end": 27.43,
    "who": "SEB",
    "en": "Right. Okay. Although I thought in this town it worked on a sort of \"one for you, one for me\" type system.",
    "ko": "네, 알겠어요. 근데 이 동네는 \"한 곡은 당신 거, 한 곡은 내 거\" 식으로 돌아가는 줄 알았는데요.",
@@ -82,38 +82,38 @@
   },
   {
    "start": 31.45,
-   "end": 33.55,
+   "end": 33.58,
    "who": "BILL",
    "en": "How 'bout all for you and none for me?",
    "ko": "전부 내 거, 네 건 하나도 없는 건 어때?",
    "star": false
   },
   {
-   "start": 33.59,
-   "end": 34.53,
+   "start": 33.61,
+   "end": 34.57,
    "who": "SEB",
    "en": "That's perfect, yes.",
    "ko": "완벽하네요, 네.",
    "star": false
   },
   {
-   "start": 35.77,
-   "end": 36.67,
+   "start": 35.61,
+   "end": 36.71,
    "who": "SEB",
    "en": "Mutual decision, then.",
    "ko": "그럼 합의한 걸로 하죠.",
    "star": true
   },
   {
-   "start": 36.73,
-   "end": 38.03,
+   "start": 36.74,
+   "end": 38.07,
    "who": "BILL",
    "en": "Right. Made by me.",
    "ko": "그래. 내가 정한 거지만.",
    "star": false
   },
   {
-   "start": 38.07,
+   "start": 38.1,
    "end": 40.41,
    "who": "SEB",
    "en": "Right. And I sign off on it, so...",
@@ -122,15 +122,15 @@
   },
   {
    "start": 40.45,
-   "end": 42.05,
+   "end": 42.07,
    "who": "BILL",
    "en": "Whatever. Tell yourself what you wanna know.",
    "ko": "마음대로 생각해.",
    "star": false
   },
   {
-   "start": 43.61,
-   "end": 44.89,
+   "start": 43.16,
+   "end": 45.01,
    "who": "BILL",
    "en": "Well. Welcome back.",
    "ko": "자. 돌아온 걸 환영해.",

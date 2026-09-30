@@ -10,22 +10,22 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 3.97,
+   "end": 4.03,
    "who": "KEITH",
    "en": "I know. It's different.",
    "ko": "알아. 다르지.",
    "star": false
   },
   {
-   "start": 6.91,
-   "end": 8.09,
+   "start": 6.55,
+   "end": 8.27,
    "who": "KEITH",
    "en": "But you say you wanna save jazz.",
    "ko": "근데 넌 재즈를 살리고 싶다며.",
    "star": false
   },
   {
-   "start": 8.99,
+   "start": 8.77,
    "end": 11.13,
    "who": "KEITH",
    "en": "How you gonna save jazz if no one's listening?",
@@ -33,8 +33,8 @@
    "star": true
   },
   {
-   "start": 11.75,
-   "end": 13.93,
+   "start": 11.3,
+   "end": 14.02,
    "who": "KEITH",
    "en": "Jazz is dying because of people like you.",
    "ko": "재즈가 죽어가는 건 너 같은 사람들 때문이야.",
@@ -42,23 +42,23 @@
   },
   {
    "start": 14.05,
-   "end": 17.63,
+   "end": 17.67,
    "who": "KEITH",
    "en": "You're playin' to 90-year-olds at The Lighthouse.",
    "ko": "라이트하우스에서 아흔 살 노인들 앞에서 연주하잖아.",
    "star": false
   },
   {
-   "start": 18.65,
-   "end": 20.25,
+   "start": 18.43,
+   "end": 20.29,
    "who": "KEITH",
    "en": "Where are the kids? Where are the young people?",
    "ko": "애들은 어디 있어? 젊은 사람들은?",
    "star": false
   },
   {
-   "start": 21.43,
-   "end": 25.21,
+   "start": 20.98,
+   "end": 25.31,
    "who": "KEITH",
    "en": "You're so obsessed with Kenny Clarke and Thelonious Monk.",
    "ko": "넌 케니 클라크랑 셀로니어스 몽크에 너무 집착해.",
@@ -66,22 +66,22 @@
   },
   {
    "start": 25.45,
-   "end": 26.57,
+   "end": 26.79,
    "who": "KEITH",
    "en": "These guys were revolutionaries.",
    "ko": "그 사람들은 혁명가였어.",
    "star": false
   },
   {
-   "start": 27.49,
-   "end": 30.97,
+   "start": 27.37,
+   "end": 31.09,
    "who": "KEITH",
    "en": "How are you gonna be a revolutionary if you're such a traditionalist?",
    "ko": "그렇게 전통만 붙들고 있으면서 어떻게 혁명가가 돼?",
    "star": false
   },
   {
-   "start": 31.49,
+   "start": 31.39,
    "end": 35.05,
    "who": "KEITH",
    "en": "You're holdin' onto the past, but jazz is about the future.",
@@ -90,7 +90,7 @@
   },
   {
    "start": 41.71,
-   "end": 44.79,
+   "end": 44.83,
    "who": "KEITH",
    "en": "The other guy, he wasn't as good as you.",
    "ko": "전에 있던 친구는 너만큼 잘하지 못했어.",
@@ -98,7 +98,7 @@
   },
   {
    "start": 46.29,
-   "end": 48.57,
+   "end": 48.67,
    "who": "KEITH",
    "en": "But you're a pain in the ass, man.",
    "ko": "근데 넌 진짜 골치 아픈 놈이야.",

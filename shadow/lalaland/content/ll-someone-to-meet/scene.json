@@ -9,7 +9,7 @@
  "video": "someone_to_meet.mp4",
  "sentences": [
   {
-   "start": 0.55,
+   "start": 0.33,
    "end": 2.29,
    "who": "LAURA",
    "en": "When are you gonna unpack these boxes?",
@@ -17,23 +17,23 @@
    "star": true
   },
   {
-   "start": 3.15,
-   "end": 4.81,
+   "start": 3.13,
+   "end": 4.85,
    "who": "SEB",
    "en": "When I unpack them in my own club.",
    "ko": "내 클럽 차리면 거기서 풀 거야.",
    "star": false
   },
   {
-   "start": 4.85,
-   "end": 8.09,
+   "start": 4.88,
+   "end": 8.49,
    "who": "LAURA",
    "en": "Oh, Sebastian! It's like a girl broke up with you and you're stalking her.",
    "ko": "세상에, 세바스찬! 여자한테 차이고 스토킹하는 사람 같잖아.",
    "star": false
   },
   {
-   "start": 8.75,
+   "start": 8.53,
    "end": 10.13,
    "who": "LAURA",
    "en": "You're not still going by there, are you?",
@@ -42,23 +42,23 @@
   },
   {
    "start": 12.89,
-   "end": 15.01,
+   "end": 15.13,
    "who": "SEB",
    "en": "You won't believe it. They turned it into a samba-tapas place.",
    "ko": "믿기지도 않을걸. 거길 삼바·타파스 집으로 바꿔놨어.",
    "star": false
   },
   {
-   "start": 17.23,
-   "end": 21.61,
+   "start": 16.78,
+   "end": 21.68,
    "who": "SEB",
    "en": "Samba. Tapas. Pick one, you know? Do one right.",
    "ko": "삼바. 타파스. 하나만 골라야지. 하나라도 제대로 하든가.",
    "star": false
   },
   {
-   "start": 21.79,
-   "end": 23.05,
+   "start": 21.71,
+   "end": 23.09,
    "who": "LAURA",
    "en": "I have someone I want you to meet.",
    "ko": "너한테 소개해주고 싶은 사람이 있어.",
@@ -66,23 +66,23 @@
   },
   {
    "start": 23.55,
-   "end": 26.67,
+   "end": 26.77,
    "who": "SEB",
    "en": "I don't wanna meet anyone. No, no, I don't wanna meet anyone.",
    "ko": "아무도 안 만날래. 아니, 아무도 안 만나.",
    "star": false
   },
   {
-   "start": 26.71,
-   "end": 28.19,
+   "start": 26.8,
+   "end": 28.23,
    "who": "LAURA",
    "en": "Dad gave you this? You'll like her.",
    "ko": "이거 아빠가 준 거야? 그 사람 마음에 들 거야.",
    "star": false
   },
   {
-   "start": 29.03,
-   "end": 31.61,
+   "start": 28.58,
+   "end": 31.7,
    "who": "SEB",
    "en": "I don't think I'm gonna like her. Does she like jazz?",
    "ko": "마음에 안 들 것 같은데. 그 사람 재즈 좋아해?",
@@ -90,7 +90,7 @@
   },
   {
    "start": 31.73,
-   "end": 32.39,
+   "end": 32.45,
    "who": "LAURA",
    "en": "Probably not.",
    "ko": "아마 아닐걸.",
@@ -98,15 +98,15 @@
   },
   {
    "start": 32.71,
-   "end": 33.65,
+   "end": 33.68,
    "who": "SEB",
    "en": "Then what are we gonna talk about?",
    "ko": "그럼 무슨 얘길 해?",
    "star": false
   },
   {
-   "start": 33.69,
-   "end": 35.29,
+   "start": 33.71,
+   "end": 35.35,
    "who": "LAURA",
    "en": "I don't know! It doesn't matter, okay?",
    "ko": "몰라! 그게 중요한 게 아니잖아.",
@@ -114,23 +114,23 @@
   },
   {
    "start": 35.57,
-   "end": 38.77,
+   "end": 38.9,
    "who": "LAURA",
    "en": "Because you're living like a hermit. You're driving without insurance!",
    "ko": "너 지금 은둔자처럼 살잖아. 보험도 없이 운전하고!",
    "star": false
   },
   {
-   "start": 38.81,
-   "end": 39.37,
+   "start": 38.93,
+   "end": 39.46,
    "who": "SEB",
    "en": "\"It doesn't matter\"?",
    "ko": "\"중요하지 않다\"고?",
    "star": false
   },
   {
-   "start": 39.41,
-   "end": 40.29,
+   "start": 39.49,
+   "end": 40.39,
    "who": "LAURA",
    "en": "Yeah, it doesn't matter.",
    "ko": "응, 중요하지 않아.",

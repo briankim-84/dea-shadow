@@ -10,7 +10,7 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 2.87,
+   "end": 2.99,
    "who": "SEB",
    "en": "This is Mia. Mia, Keith.",
    "ko": "여긴 미아. 미아, 이쪽은 키스.",
@@ -18,7 +18,7 @@
   },
   {
    "start": 3.21,
-   "end": 4.19,
+   "end": 4.31,
    "who": "KEITH",
    "en": "Hi, Mia. Nice to meet you.",
    "ko": "안녕하세요, 미아. 반가워요.",
@@ -26,15 +26,15 @@
   },
   {
    "start": 4.95,
-   "end": 7.67,
+   "end": 7.71,
    "who": "KEITH",
    "en": "I used to play with this guy. Went to school together.",
    "ko": "이 친구랑 예전에 같이 연주했어요. 학교도 같이 다녔고요.",
    "star": true
   },
   {
-   "start": 8.27,
-   "end": 9.27,
+   "start": 8.25,
+   "end": 9.31,
    "who": "KEITH",
    "en": "So how you been, brother?",
    "ko": "그래서 어떻게 지냈어, 친구?",
@@ -42,7 +42,7 @@
   },
   {
    "start": 9.49,
-   "end": 11.63,
+   "end": 11.66,
    "who": "SEB",
    "en": "Great. Never been better. How 'bout you?",
    "ko": "좋지. 이보다 좋을 수 없어. 너는?",
@@ -50,23 +50,23 @@
   },
   {
    "start": 11.69,
-   "end": 13.31,
+   "end": 13.28,
    "who": "KEITH",
    "en": "I been really good. Been very busy.",
    "ko": "아주 잘 지냈어. 엄청 바빴고.",
    "star": true
   },
   {
-   "start": 13.51,
-   "end": 14.31,
+   "start": 13.31,
+   "end": 14.47,
    "who": "KEITH",
    "en": "I got a new combo.",
    "ko": "새 밴드를 꾸렸어.",
    "star": false
   },
   {
-   "start": 16.25,
-   "end": 17.03,
+   "start": 16.19,
+   "end": 17.11,
    "who": "KEITH",
    "en": "We're lookin' for keys.",
    "ko": "키보드 칠 사람 찾고 있어.",
@@ -74,15 +74,15 @@
   },
   {
    "start": 18.43,
-   "end": 19.77,
+   "end": 19.91,
    "who": "SEB",
    "en": "Are you kidding me?",
    "ko": "농담하냐?",
    "star": false
   },
   {
-   "start": 19.91,
-   "end": 20.69,
+   "start": 19.94,
+   "end": 21.01,
    "who": "KEITH",
    "en": "No, I'm not kidding you.",
    "ko": "아니, 농담 아니야.",
@@ -90,7 +90,7 @@
   },
   {
    "start": 21.25,
-   "end": 22.15,
+   "end": 22.19,
    "who": "SEB",
    "en": "No, I'm good.",
    "ko": "아니, 난 됐어.",
@@ -98,15 +98,15 @@
   },
   {
    "start": 22.41,
-   "end": 23.25,
+   "end": 23.33,
    "who": "KEITH",
    "en": "Are you sure? It pays.",
    "ko": "진짜? 돈 되는데.",
    "star": false
   },
   {
-   "start": 26.27,
-   "end": 28.53,
+   "start": 26.11,
+   "end": 28.63,
    "who": "KEITH",
    "en": "Let's just grab a drink then. It's been too long.",
    "ko": "그럼 술이나 한잔하자. 너무 오랜만이다.",

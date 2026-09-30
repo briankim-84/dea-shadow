@@ -10,7 +10,7 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 2.57,
+   "end": 2.59,
    "who": "SEB",
    "en": "We're just gonna have to try and see each other. We never see each other.",
    "ko": "어떻게든 서로 보려고 해야지. 우리 통 못 보잖아.",
@@ -18,7 +18,7 @@
   },
   {
    "start": 3.69,
-   "end": 4.99,
+   "end": 5.03,
    "who": "MIA",
    "en": "I know, but when are you done?",
    "ko": "알아. 근데 언제 끝나?",
@@ -26,7 +26,7 @@
   },
   {
    "start": 6.73,
-   "end": 8.09,
+   "end": 8.17,
    "who": "SEB",
    "en": "What do you mean? I mean...",
    "ko": "무슨 뜻이야?",
@@ -42,15 +42,15 @@
   },
   {
    "start": 11.61,
-   "end": 14.63,
+   "end": 14.73,
    "who": "SEB",
    "en": "After we finish, we're gonna go and record, and then we go back on tour.",
    "ko": "끝나면 녹음하러 가고, 그다음엔 다시 투어야.",
    "star": false
   },
   {
-   "start": 15.59,
-   "end": 18.85,
+   "start": 15.49,
+   "end": 18.87,
    "who": "SEB",
    "en": "You know, we tour so we can make the record, so we can go back and tour the record.",
    "ko": "음반 내려고 투어 돌고, 그 음반으로 또 투어 도는 거지.",
@@ -58,23 +58,23 @@
   },
   {
    "start": 23.03,
-   "end": 24.69,
+   "end": 24.75,
    "who": "MIA",
    "en": "So it's like the long haul?",
    "ko": "그럼 장기전이네?",
    "star": false
   },
   {
-   "start": 28.51,
-   "end": 29.87,
+   "start": 28.39,
+   "end": 29.91,
    "who": "SEB",
    "en": "What do you mean, \"the long haul\"?",
    "ko": "\"장기전\"이라니 무슨 뜻이야?",
    "star": false
   },
   {
-   "start": 30.37,
-   "end": 36.95,
+   "start": 29.94,
+   "end": 37.03,
    "who": "MIA",
    "en": "I mean the long haul, like you're gonna stay in this band for a long time. On tour.",
    "ko": "장기전 말이야. 이 밴드에 오래 있을 거잖아. 투어하면서.",
@@ -82,7 +82,7 @@
   },
   {
    "start": 39.81,
-   "end": 41.17,
+   "end": 41.25,
    "who": "SEB",
    "en": "What did you think I was gonna do?",
    "ko": "내가 뭘 할 줄 알았는데?",
@@ -97,8 +97,8 @@
    "star": true
   },
   {
-   "start": 47.21,
-   "end": 48.65,
+   "start": 47.15,
+   "end": 48.67,
    "who": "SEB",
    "en": "You didn't think it would be successful?",
    "ko": "잘될 거라고 생각 안 했구나?",
@@ -114,46 +114,46 @@
   },
   {
    "start": 55.07,
-   "end": 59.03,
+   "end": 59.09,
    "who": "MIA",
    "en": "You're gonna be on tour for, what, months now? Years?",
    "ko": "몇 달이고, 몇 년이고 투어를 하게 될 거잖아?",
    "star": false
   },
   {
-   "start": 59.55,
-   "end": 61.19,
+   "start": 59.53,
+   "end": 61.26,
    "who": "SEB",
    "en": "Yeah. I don't believe... This is it.",
    "ko": "응. 그러니까... 이게 지금 내 일이야.",
    "star": false
   },
   {
-   "start": 61.23,
-   "end": 67.33,
+   "start": 61.29,
+   "end": 67.37,
    "who": "SEB",
    "en": "I mean, it could easily be... I could be on tour with this for a couple of years, at least. Just this record.",
    "ko": "쉽게 몇 년은 이걸로 투어할 수도 있어. 이 음반 하나로만.",
    "star": false
   },
   {
-   "start": 68.69,
-   "end": 70.55,
+   "start": 68.57,
+   "end": 70.59,
    "who": "MIA",
    "en": "Do you like the music you're playing?",
    "ko": "지금 하는 음악 좋아해?",
    "star": false
   },
   {
-   "start": 73.23,
-   "end": 78.11,
+   "start": 72.78,
+   "end": 78.23,
    "who": "SEB",
    "en": "I don't... I don't know what it matters.",
    "ko": "난... 그게 무슨 상관인지 모르겠어.",
    "star": false
   },
   {
-   "start": 78.95,
+   "start": 78.93,
    "end": 86.87,
    "who": "MIA",
    "en": "Well, it matters, because if you're gonna give up your dream, I think it matters that you like what you're playing on the road for years.",
@@ -162,15 +162,15 @@
   },
   {
    "start": 89.51,
-   "end": 91.17,
+   "end": 91.14,
    "who": "SEB",
    "en": "Do you like the music I'm playing?",
    "ko": "넌 내가 하는 음악 좋아해?",
    "star": false
   },
   {
-   "start": 91.31,
-   "end": 96.93,
+   "start": 91.17,
+   "end": 96.97,
    "who": "MIA",
    "en": "Yeah. I do. I just didn't think that you did.",
    "ko": "응, 좋아. 당신은 안 좋아하는 줄 알았어.",

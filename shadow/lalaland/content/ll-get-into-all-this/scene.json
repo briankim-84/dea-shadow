@@ -9,8 +9,8 @@
  "video": "get_into_all_this.mp4",
  "sentences": [
   {
-   "start": 0.55,
-   "end": 2.55,
+   "start": 0.51,
+   "end": 2.59,
    "who": "SEB",
    "en": "Hey! How'd you get into all this?",
    "ko": "근데! 어쩌다 이 일을 하게 됐어요?",
@@ -34,7 +34,7 @@
   },
   {
    "start": 8.67,
-   "end": 10.75,
+   "end": 10.83,
    "who": "MIA",
    "en": "Oh, um... My aunt was an actress.",
    "ko": "아, 음... 이모가 배우였어요.",
@@ -42,15 +42,15 @@
   },
   {
    "start": 12.73,
-   "end": 14.13,
+   "end": 14.17,
    "who": "MIA",
    "en": "She was in a traveling theater company.",
    "ko": "순회 극단에 계셨어요.",
    "star": false
   },
   {
-   "start": 15.13,
-   "end": 16.51,
+   "start": 14.68,
+   "end": 16.59,
    "who": "MIA",
    "en": "I grew up in Boulder City, Nevada.",
    "ko": "전 네바다 볼더시티에서 자랐어요.",
@@ -58,7 +58,7 @@
   },
   {
    "start": 17.09,
-   "end": 21.21,
+   "end": 21.31,
    "who": "MIA",
    "en": "So across the street from my house there was this little library that had an old movie section.",
    "ko": "집 건너편에 옛날 영화 코너가 있는 작은 도서관이 있었어요.",
@@ -66,7 +66,7 @@
   },
   {
    "start": 21.57,
-   "end": 31.03,
+   "end": 31.23,
    "who": "MIA",
    "en": "So she took me and we spent an entire day watching all these old movies like Notorious and Bringing Up Baby and Casablanca. And...",
    "ko": "이모가 절 데려가서 하루 종일 옛날 영화를 봤어요. 오명, 베이비 길들이기, 카사블랑카 같은 거요. 그리고...",
@@ -74,31 +74,31 @@
   },
   {
    "start": 33.77,
-   "end": 34.71,
+   "end": 34.79,
    "who": "SEB",
    "en": "She sounds incredible.",
    "ko": "대단한 분이셨네요.",
    "star": false
   },
   {
-   "start": 34.81,
-   "end": 35.43,
+   "start": 34.82,
+   "end": 35.44,
    "who": "MIA",
    "en": "She was incredible.",
    "ko": "대단한 분이었죠.",
    "star": false
   },
   {
-   "start": 35.75,
-   "end": 42.99,
+   "start": 35.47,
+   "end": 43.05,
    "who": "MIA",
    "en": "And I would put on all these plays in my bedroom, and it would basically just be she and I re-enacting those scenes from the movies.",
    "ko": "그리고 제 방에서 연극을 올리곤 했는데, 사실상 이모랑 저랑 영화 장면을 따라 하는 거였어요.",
    "star": false
   },
   {
-   "start": 44.01,
-   "end": 45.27,
+   "start": 43.83,
+   "end": 45.43,
    "who": "MIA",
    "en": "And then I would write my own plays.",
    "ko": "그러다 제가 직접 연극을 쓰기도 했고요.",

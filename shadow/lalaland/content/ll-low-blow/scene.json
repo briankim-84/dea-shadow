@@ -10,14 +10,14 @@
  "sentences": [
   {
    "start": 0.55,
-   "end": 1.38,
+   "end": 1.44,
    "who": "LAURA",
    "en": "You need to get serious.",
    "ko": "너 정신 좀 차려야 돼.",
    "star": true
   },
   {
-   "start": 1.41,
+   "start": 1.47,
    "end": 3.26,
    "who": "SEB",
    "en": "Okay. Well, I know a guy with a face tattoo that you should see.",
@@ -26,14 +26,14 @@
   },
   {
    "start": 3.29,
-   "end": 3.99,
+   "end": 4.03,
    "who": "LAURA",
    "en": "Okay, low blow.",
    "ko": "야, 그건 반칙이지.",
    "star": true
   },
   {
-   "start": 4.03,
+   "start": 4.06,
    "end": 4.59,
    "who": "SEB",
    "en": "With a heart of gold.",
@@ -42,7 +42,7 @@
   },
   {
    "start": 4.63,
-   "end": 5.49,
+   "end": 5.62,
    "who": "LAURA",
    "en": "Get serious!",
    "ko": "정신 좀 차려!",
@@ -50,15 +50,15 @@
   },
   {
    "start": 5.65,
-   "end": 11.05,
+   "end": 11.13,
    "who": "SEB",
    "en": "\"Get serious\"? Laura... I had a very serious plan for my future.",
    "ko": "\"정신 차려\"? 누나... 나도 미래에 대해 아주 진지한 계획이 있었어.",
    "star": false
   },
   {
-   "start": 11.13,
-   "end": 13.03,
+   "start": 11.16,
+   "end": 13.23,
    "who": "SEB",
    "en": "It's not my fault I got shanghaied.",
    "ko": "내가 당한 건 내 잘못이 아니잖아.",
@@ -66,31 +66,31 @@
   },
   {
    "start": 13.53,
-   "end": 16.35,
+   "end": 16.38,
    "who": "LAURA",
    "en": "You didn't get shanghaied. You got ripped off!",
    "ko": "당한 게 아니라 그냥 사기당한 거야!",
    "star": false
   },
   {
-   "start": 16.69,
-   "end": 17.71,
+   "start": 16.41,
+   "end": 17.74,
    "who": "SEB",
    "en": "What's the difference?",
    "ko": "그게 무슨 차이야?",
    "star": false
   },
   {
-   "start": 18.03,
-   "end": 20.09,
+   "start": 17.77,
+   "end": 20.23,
    "who": "LAURA",
    "en": "I don't know. It's not as romantic as that.",
    "ko": "몰라. 그렇게 낭만적인 얘기는 아니라는 거지.",
    "star": false
   },
   {
-   "start": 23.31,
-   "end": 25.71,
+   "start": 23.29,
+   "end": 25.79,
    "who": "LAURA",
    "en": "Everybody knew that guy was shady except for you.",
    "ko": "그 남자 수상한 거 너 빼고 다 알았어.",
@@ -105,15 +105,15 @@
    "star": false
   },
   {
-   "start": 30.77,
-   "end": 33.99,
+   "start": 30.58,
+   "end": 34.05,
    "who": "LAURA",
    "en": "Unpaid bills are not romantic. Call her.",
    "ko": "밀린 청구서는 낭만이 아니야. 그 사람한테 전화해.",
    "star": false
   },
   {
-   "start": 35.07,
+   "start": 34.62,
    "end": 36.59,
    "who": "SEB",
    "en": "I'm not gonna call her. And the thing is...",
@@ -122,23 +122,23 @@
   },
   {
    "start": 36.63,
-   "end": 39.03,
+   "end": 39.13,
    "who": "SEB",
    "en": "You're acting like life's got me on the ropes.",
    "ko": "누나는 내가 인생에 몰려서 궁지에 빠진 것처럼 굴잖아.",
    "star": true
   },
   {
-   "start": 39.65,
-   "end": 41.83,
+   "start": 39.41,
+   "end": 41.91,
    "who": "SEB",
    "en": "I want to be on the ropes. Okay?",
    "ko": "난 일부러 몰려 있는 거야. 알겠어?",
    "star": false
   },
   {
-   "start": 41.87,
-   "end": 45.73,
+   "start": 41.94,
+   "end": 45.87,
    "who": "SEB",
    "en": "I'm letting life hit me 'til it gets tired. Then I'm gonna hit back.",
    "ko": "인생이 지칠 때까지 맞아주는 거지. 그다음에 반격하는 거야.",
@@ -146,22 +146,22 @@
   },
   {
    "start": 46.15,
-   "end": 47.35,
+   "end": 47.55,
    "who": "SEB",
    "en": "It's a classic rope-a-dope.",
    "ko": "전형적인 로프어도프 작전이야.",
    "star": false
   },
   {
-   "start": 48.95,
-   "end": 52.13,
+   "start": 48.5,
+   "end": 52.21,
    "who": "LAURA",
    "en": "Okay, Ali. I love you. Unpack the boxes.",
    "ko": "그래, 알리 선수. 사랑해. 박스 좀 풀어.",
    "star": false
   },
   {
-   "start": 52.59,
+   "start": 52.24,
    "end": 53.63,
    "who": "SEB",
    "en": "I'm gonna change the locks.",
@@ -169,16 +169,16 @@
    "star": false
   },
   {
-   "start": 54.01,
-   "end": 54.83,
+   "start": 53.66,
+   "end": 54.87,
    "who": "LAURA",
    "en": "You can't afford it.",
    "ko": "그럴 돈도 없잖아.",
    "star": true
   },
   {
-   "start": 56.33,
-   "end": 58.71,
+   "start": 55.88,
+   "end": 58.79,
    "who": "SEB",
    "en": "I'm a phoenix rising from the ashes.",
    "ko": "난 잿더미에서 날아오르는 불사조야.",
