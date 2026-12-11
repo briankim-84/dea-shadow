@@ -30,6 +30,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;
   opacity:.14}
 
 header{padding:34px 22px 6px 46px;position:relative;z-index:1}
+.hubback{display:none;width:fit-content;font-size:13px;color:var(--sub);text-decoration:none;margin:-16px 0 14px}
 .klass{display:flex;align-items:baseline;gap:10px}
 .klass .no{font-family:var(--disp);font-weight:900;font-size:11px;letter-spacing:2px;color:var(--stamp);
   border:1.5px solid var(--stamp);padding:3px 7px;transform:rotate(-2deg)}
@@ -308,6 +309,7 @@ footer{margin:40px 22px 0 46px;padding-top:14px;border-top:1.5px solid var(--ink
   <div class="rail"></div>
 
   <header>
+    <a class="hubback" id="hubback">← 오늘 할 일로</a>
     <div class="klass"><span class="no">ARCHIVE</span><span class="cat">SHADOWING FILM LIBRARY</span></div>
     <h1>Do English<br>with <span class="thin">Brian</span></h1>
     <div class="svc"><span class="l"></span><span>listen &amp; shadow</span><small id="stat">— 미드·영화 한 장면 섀도잉</small></div>
@@ -744,5 +746,18 @@ window.addEventListener('dewb:sync',()=>{ if(!prog.classList.contains('hidden'))
 window.addEventListener('dewb:ready',()=>{ if(!prog.classList.contains('hidden')) renderProgress(); });
 </script>
 <script src="sync.js"></script>
+<script>
+/* 학생 허브에서 들어왔으면 돌아가는 버튼을 보여 줌 */
+(function(){ try{
+  var isHub=function(u){ try{ var x=new URL(u); return x.origin===location.origin && /^\/dea-m8q3\/[a-z]+-[a-z0-9]{4}\/(index\.html)?$/.test(x.pathname); }catch(e){ return false; } };
+  var hub=isHub(document.referrer) ? document.referrer : sessionStorage.getItem("dewb:hubref");
+  if(hub && isHub(hub)){ sessionStorage.setItem("dewb:hubref",hub); var a=document.getElementById("hubback"); a.href=hub; a.style.display="block";
+    /* 비밀번호 화면이 떠 있을 때도 돌아갈 수 있게 */
+    var ov=function(){ var b=document.querySelector("#dewb-ov .bx"); if(b && !b.querySelector(".ovback")){ var l=document.createElement("a"); l.className="ovback"; l.href=hub; l.textContent="← 오늘 할 일로";
+      l.style.cssText="display:block;margin-top:14px;font-size:13px;color:#9C99A3;text-decoration:none;text-align:center"; b.appendChild(l); } };
+    ov(); var mo=new MutationObserver(ov); mo.observe(document.body,{childList:true}); setTimeout(function(){ mo.disconnect(); },20000);
+  }
+}catch(e){} })();
+</script>
 </body>
 </html>
