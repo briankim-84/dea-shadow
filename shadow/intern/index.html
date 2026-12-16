@@ -390,7 +390,9 @@ async function openScene(id){
     v.addEventListener('pause',updateCap);
     /* iOS: 영상 재생이 오디오 세션을 가로채면 살아있는 마이크가 '조용히' 무음화됨(track은 live로 보임)
        → 재생 시작 시 마이크 반납, 다음 녹음에서 새로 획득 (영상 정지 후 획득 경로는 v1에서 검증됨) */
-    v.addEventListener('play',()=>{ try{ if(!recording) releaseMic(); }catch(e){} });
+    /* v5: 마이크가 켜진 채 재생이 시작되면 iOS가 통화 음량으로 고정하고 재생 중에는 마이크를 꺼도 안 풀림(소리가 작게 남)
+       → 마이크를 끄고 잠깐 멈췄다가 이어서 재생. Play line 버튼은 playSegment에서 재생 전에 처리 */
+    v.addEventListener('play',()=>{ try{ micYieldIfPlaying(); }catch(e){} });
     /* LINE BY LINE(layer 2): 영상 자체 재생 버튼을 눌러도 현재 라인 구간만 */
     v.addEventListener('play',()=>{
       if(layer===2 && !segTimer){
@@ -485,11 +487,26 @@ function markPlaying(i){
 }
 
 /* ---- 구간 재생 ---- */
+/* v5: 녹음 뒤 영상 소리가 작게 나는 문제(iOS)
+   마이크가 켜진 채 재생이 시작되면 통화 음량으로 고정되고, 재생 중에는 마이크를 꺼도 풀리지 않음
+   → 재생 전에 마이크를 끄고 MIC_GAP만큼 쉰 뒤 재생. 이미 재생 중이면 잠깐 멈췄다가 이어서 재생 */
+var micGapTimer=null, MIC_GAP=300;
+function micHeld(){ try{ return !!sharedMic&&sharedMic.getAudioTracks().some(t=>t.readyState==='live'); }catch(e){ return false; } }
+function micYieldIfPlaying(){
+  const v=vid(); if(!v||v.paused||recording||!micHeld()) return;
+  releaseMic(); v.pause(); clearTimeout(micGapTimer);
+  micGapTimer=setTimeout(()=>{ micGapTimer=null; const p=v.play(); if(p&&p.catch)p.catch(()=>{}); },MIC_GAP);
+}
 function playSegment(a,b,rate,loop){
   const v=vid(); if(!v)return;
   stopSeg();
   v.currentTime=a; v.playbackRate=rate||1;
-  v.play().catch(()=>{});
+  if(!recording&&micHeld()){
+    releaseMic();
+    micGapTimer=setTimeout(()=>{ micGapTimer=null;
+      const p=v.play(); if(p&&p.catch)p.catch(e=>{ if(e&&e.name==='NotAllowedError'&&segTimer&&v.paused){ stopSeg(); syncPlayBtn(false); } });
+    },MIC_GAP);
+  } else v.play().catch(()=>{});
   segTimer=setInterval(()=>{
     if(v.currentTime>=b-0.03){
       if(loop && looping){ v.currentTime=a; }
@@ -497,7 +514,7 @@ function playSegment(a,b,rate,loop){
     }
   },50);
 }
-function stopSeg(){ clearInterval(segTimer); segTimer=null; const v=vid(); if(v)v.pause(); }
+function stopSeg(){ clearInterval(segTimer); segTimer=null; clearTimeout(micGapTimer); micGapTimer=null; const v=vid(); if(v)v.pause(); }
 
 /* LINE BY LINE에서 영상 기본 컨트롤로 재생 시, 현재 라인 끝에서 자동 정지 */
 let lineStopTimer=null;
@@ -603,6 +620,8 @@ async function toggleRec(){
     /* v4: stop 이후 도착하는 마지막 dataavailable을 기다린 뒤 blob 생성 */
     setTimeout(()=>{
     const blob=new Blob(chunks,{type:(recorder&&recorder.mimeType)||mt||'audio/mp4'});
+    /* v5: Stop 직후 바로 재생을 눌러 이미 영상이 돌고 있으면 마이크를 끄고 이어서 재생 */
+    try{ micYieldIfPlaying(); }catch(e){}
     /* iOS에서 간혹 빈 blob → 안내 후 중단 */
     if(!blob||blob.size<200){ btn.classList.remove('recording'); btn.innerHTML='● Record'; $("note").textContent='녹음이 너무 짧아요 — 다시 눌러 말해보세요'; return; }
     if(MYREC[keyAt]&&MYREC[keyAt].url){ try{URL.revokeObjectURL(MYREC[keyAt].url);}catch(e){} }
