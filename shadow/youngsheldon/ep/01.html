@@ -34,4 +34,4 @@ $('pick').replaceChildren(...(S.pick.length?S.pick:[0]).map(n=>{const l=document
 document.querySelectorAll('.k').forEach(b=>b.addEventListener('click',()=>{const n=+b.dataset.n;if(S.pick.includes(n))S.pick=S.pick.filter(x=>x!==n);else{if(S.pick.length>2)S.pick.shift();S.pick.push(n)}save();show()}));show();
 if(S.t>20){$('go').textContent=mmss(S.t)+'부터 이어서 보기';$('go').hidden=false;$('go').addEventListener('click',()=>jump(S.t))}
 let last=0;v.addEventListener('timeupdate',()=>{if(Math.abs(v.currentTime-last)<5)return;last=v.currentTime;S.t=v.duration-last<15?0:Math.floor(last);save()});
-v.addEventListener('play',()=>{$('go').hidden=true});</script></body></html>
+v.addEventListener('play',()=>{$('go').hidden=true});</script><script src="../../sync.js"></script></body></html>
